@@ -9474,8 +9474,8 @@
           "name": "Aircraft Loading and Handling / GSE Operation L2 - Initial (GHT-ACHL (I))"
         },
         {
-          "id": "407",
-          "name": "Airside Safety Human Factors and SMS - Initial (GHT-SAFT (I))"
+          "id": "1927",
+          "name": "Airside Safety Human Factors and SMS {ENG} - Initial (GHT-SAFT (EN) (I))"
         },
         {
           "id": "614",
@@ -9494,8 +9494,8 @@
           "name": "General Data Protection Regulation {EN} (GHT-GDPR (EN))"
         },
         {
-          "id": "576",
-          "name": "Security Procedures Ramp/Baggage Handling Personnel - Initial (GHT-SECR (I))"
+          "id": "1925",
+          "name": "Security Procedures Ramp/Baggage Handling Personnel {ENG} - Initial (GHT-SECR (EN) (I))"
         },
         {
           "id": "683",
@@ -15760,7 +15760,7 @@
         },
         {
           "id": "16363",
-          "name": "\u03A0. \u039B\u0395\u039C\u0395\u03A3\u0397"
+          "name": "\u03A0. \u039B\u0395\u039C\u03A0\u0395\u03A3\u0397"
         },
         {
           "id": "15562",
@@ -16605,8 +16605,8 @@
       ],
       "courses": [
         {
-          "id": "407",
-          "name": "Airside Safety Human Factors and SMS - Initial (GHT-SAFT (I))"
+          "id": "1927",
+          "name": "Airside Safety Human Factors and SMS {ENG} - Initial (GHT-SAFT (EN) (I))"
         },
         {
           "id": "599",
@@ -31756,8 +31756,8 @@
           "name": "Aircraft Loading and Handling / GSE Operation L2 - Initial (GHT-ACHL (I))"
         },
         {
-          "id": "407",
-          "name": "Airside Safety Human Factors and SMS - Initial (GHT-SAFT (I))"
+          "id": "1927",
+          "name": "Airside Safety Human Factors and SMS {ENG} - Initial (GHT-SAFT (EN) (I))"
         },
         {
           "id": "629",
@@ -31776,8 +31776,8 @@
           "name": "Live Animal Regulations for Aircraft Loaders/Operators {EN} (GHT-LARA (EN))"
         },
         {
-          "id": "576",
-          "name": "Security Procedures Ramp/Baggage Handling Personnel - Initial (GHT-SECR (I))"
+          "id": "1925",
+          "name": "Security Procedures Ramp/Baggage Handling Personnel {ENG} - Initial (GHT-SECR (EN) (I))"
         },
         {
           "id": "683",
@@ -33124,8 +33124,8 @@
           "name": "Aircraft Cleaner On the Job Training (OTJ-ACCL)"
         },
         {
-          "id": "407",
-          "name": "Airside Safety Human Factors and SMS - Initial (GHT-SAFT (I))"
+          "id": "1927",
+          "name": "Airside Safety Human Factors and SMS {ENG} - Initial (GHT-SAFT (EN) (I))"
         },
         {
           "id": "520",
@@ -33140,8 +33140,8 @@
           "name": "General Data Protection Regulation {EN} (GHT-GDPR (EN))"
         },
         {
-          "id": "576",
-          "name": "Security Procedures Ramp/Baggage Handling Personnel - Initial (GHT-SECR (I))"
+          "id": "1925",
+          "name": "Security Procedures Ramp/Baggage Handling Personnel {ENG} - Initial (GHT-SECR (EN) (I))"
         },
         {
           "id": "685",
@@ -41258,6 +41258,10 @@
           "name": "B. SHIWAKOTI"
         },
         {
+          "id": "16367",
+          "name": "C. BISMARK"
+        },
+        {
           "id": "16038",
           "name": "M. BAJARDO"
         },
@@ -41388,6 +41392,10 @@
           "name": "\u0393. \u039D\u03A4\u039F\u03A5\u0392\u0391\u039B\u0397"
         },
         {
+          "id": "583",
+          "name": "\u0394. \u039A\u039F\u03A5\u03A4\u03A3\u039F\u03A5\u039B\u0397\u03A3"
+        },
+        {
           "id": "8722",
           "name": "\u0394. \u0391\u039D\u0391\u03A3\u03A4\u0391\u03A3\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
         },
@@ -41408,12 +41416,12 @@
           "name": "\u0395. \u039A\u0391\u039B\u03A6\u0391"
         },
         {
-          "id": "8769",
-          "name": "\u0398. \u039D\u03A4\u0391\u039A\u039F\u03A5\u039B\u0391"
-        },
-        {
           "id": "8805",
           "name": "\u0398. \u03A7\u0391\u03A1\u0391\u039B\u0391\u039C\u03A0\u039F\u03A5\u03A3"
+        },
+        {
+          "id": "8769",
+          "name": "\u0398. \u039D\u03A4\u0391\u039A\u039F\u03A5\u039B\u0391"
         },
         {
           "id": "9356",
@@ -41444,12 +41452,12 @@
           "name": "\u039C. \u0392\u0399\u03A4\u03A3\u0391\u039E\u0397\u03A3"
         },
         {
-          "id": "8787",
-          "name": "\u039D. \u03A0\u0395\u03A4\u03A1\u0399\u0394\u0397\u03A3"
-        },
-        {
           "id": "8738",
           "name": "\u039D. \u039A\u0391\u039A\u0391\u03A1\u0394\u0391\u039A\u0397\u03A3"
+        },
+        {
+          "id": "8787",
+          "name": "\u039D. \u03A0\u0395\u03A4\u03A1\u0399\u0394\u0397\u03A3"
         },
         {
           "id": "8796",
@@ -69000,7 +69008,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "02/12/2026, 13:33:33",
-      "last_update_on": "02/12/2026, 14:12:56",
+      "last_update_on": "03/12/2026, 09:01:54",
       "creator_id": "460",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -69020,7 +69028,7 @@
       "custom_field_7": "Refresher Training must be provided within 24 months",
       "custom_field_9": "80 %",
       "custom_field_10": "ILT",
-      "custom_field_11": "Initial",
+      "custom_field_11": "Requalification",
       "custom_field_16": "GHT-SAFT (EN) (I)",
       "custom_field_17": "GHT-SAFT (EN) (R)",
       "custom_field_18": ""
@@ -86544,7 +86552,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "02/12/2026, 15:33:22",
-      "last_update_on": "02/12/2026, 16:08:23",
+      "last_update_on": "03/12/2026, 10:31:04",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -88780,6 +88788,40 @@
       "custom_field_18": null
     },
     {
+      "id": "1935",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "03/12/2026, 10:19:59",
+      "last_update_on": "03/12/2026, 10:19:59",
+      "creator_id": "62",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
       "id": "1916",
       "name": "New course",
       "code": "",
@@ -89162,15 +89204,15 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "06/10/2025, 13:22:42",
-      "last_update_on": "27/11/2026, 11:09:17",
+      "last_update_on": "03/12/2026, 14:32:36",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
       "start_datetime": null,
       "expiration_datetime": null,
       "level": null,
-      "shared": "0",
-      "shared_url": "",
+      "shared": "1",
+      "shared_url": "https://train4success.goldair-handling.gr/shared/start/key:LLEEIDNH",
       "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1773215780_ppeOwg.png",
       "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1773215782_ppeOwg.png",
       "certification": "GR Main Certificate",
@@ -96213,6 +96255,12 @@
       "course_id": "671",
       "prerequisite_course_id": "407",
       "prerequisite_course_name": "Airside Safety Human Factors and SMS - Initial (GHT-SAFT (I))",
+      "prerequisite_rule_set": "1"
+    },
+    {
+      "course_id": "1930",
+      "prerequisite_course_id": "1927",
+      "prerequisite_course_name": "Airside Safety Human Factors and SMS {ENG} - Initial (GHT-SAFT (EN) (I))",
       "prerequisite_rule_set": "1"
     },
     {
