@@ -1067,10 +1067,6 @@
         {
           "id": "950",
           "name": "\u03A0. \u0391\u039B\u0395\u039E\u0397\u03A3"
-        },
-        {
-          "id": "4108",
-          "name": "\u03A7. \u03A7\u039F\u03A5\u0393\u0399\u0391\u0396\u039F\u03A3"
         }
       ],
       "courses": [
@@ -3514,10 +3510,6 @@
           "name": "\u039D. \u039A\u039F\u03A5\u0392\u0391\u03A4\u03A3\u039F\u03A3"
         },
         {
-          "id": "4862",
-          "name": "\u039D. \u03A1\u0395\u039A\u039A\u0391"
-        },
-        {
           "id": "5325",
           "name": "\u03A3. \u039C\u03A0\u039F\u03A5\u03A1\u0394\u039F\u03A3"
         },
@@ -3703,12 +3695,12 @@
       "redemptions_sofar": null,
       "users": [
         {
-          "id": "207",
-          "name": "\u0391. \u039A\u039F\u03A5\u03A1\u03A4\u0395\u03A3\u0397"
-        },
-        {
           "id": "219",
           "name": "\u0391. \u039B\u039F\u03A5\u039A\u0391"
+        },
+        {
+          "id": "207",
+          "name": "\u0391. \u039A\u039F\u03A5\u03A1\u03A4\u0395\u03A3\u0397"
         },
         {
           "id": "1550",
@@ -3797,6 +3789,10 @@
         {
           "id": "2121",
           "name": "\u03A1. \u0396\u0391\u03A7\u0391\u03A1\u039F\u0393\u039B\u039F\u03A5"
+        },
+        {
+          "id": "2225",
+          "name": "\u03A3. \u0395\u039B\u0395\u0396\u0399"
         },
         {
           "id": "12782",
@@ -7504,40 +7500,40 @@
           "name": "\u039A. \u03A4\u03A3\u0391\u0393\u039A\u0391\u03A1\u0391\u039A\u0397\u03A3"
         },
         {
-          "id": "3700",
-          "name": "\u039A. \u039C\u039F\u03A5\u039B\u0391\u03A3"
+          "id": "2418",
+          "name": "\u039A. \u039C\u03A0\u039F\u03A5\u0394\u03A1\u039F\u039D\u0399\u039A\u039F\u039B\u0391\u03A3"
         },
         {
           "id": "970",
           "name": "\u039A. \u039C\u03A0\u039F\u03A5\u0396\u0399\u0391\u039D\u039F\u03A3"
         },
         {
+          "id": "8397",
+          "name": "\u039A. \u03A6\u0399\u039D\u0395\u03A3"
+        },
+        {
           "id": "4062",
           "name": "\u039A. \u039D\u03A4\u0391\u03A3\u039A\u0391\u03A3"
         },
         {
-          "id": "2418",
-          "name": "\u039A. \u039C\u03A0\u039F\u03A5\u0394\u03A1\u039F\u039D\u0399\u039A\u039F\u039B\u0391\u03A3"
+          "id": "3700",
+          "name": "\u039A. \u039C\u039F\u03A5\u039B\u0391\u03A3"
         },
         {
           "id": "988",
           "name": "\u039A. \u03A3\u03A4\u0391\u039C\u0391\u03A4\u039F\u0393\u039B\u039F\u03A5"
         },
         {
-          "id": "8397",
-          "name": "\u039A. \u03A6\u0399\u039D\u0395\u03A3"
-        },
-        {
           "id": "345",
           "name": "\u039A. \u03A6\u0399\u039B\u0399\u03A0\u03A0\u039F\u03A5"
         },
         {
-          "id": "993",
-          "name": "\u039C. \u039A\u039B\u0391\u03A5\u0394\u0399\u0391\u039D\u039F\u03A5-\u03A3\u0391\u039F\u03A5\u03A4\u03A3\u0397"
-        },
-        {
           "id": "3295",
           "name": "\u039C. \u039B\u0399\u0391\u039C\u0391\u039A\u0397"
+        },
+        {
+          "id": "993",
+          "name": "\u039C. \u039A\u039B\u0391\u03A5\u0394\u0399\u0391\u039D\u039F\u03A5-\u03A3\u0391\u039F\u03A5\u03A4\u03A3\u0397"
         },
         {
           "id": "243",
@@ -7580,16 +7576,16 @@
           "name": "\u03A0. \u039B\u0395\u0392\u0395\u039D\u03A4\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
         },
         {
-          "id": "950",
-          "name": "\u03A0. \u0391\u039B\u0395\u039E\u0397\u03A3"
-        },
-        {
           "id": "1077",
           "name": "\u03A0. \u0393\u0391\u0392\u0391\u039B\u0391\u03A3"
         },
         {
           "id": "974",
           "name": "\u03A0. \u039A\u039F\u03A5\u03A4\u03A1\u039F\u03A4\u03A3\u0399\u039F\u03A3"
+        },
+        {
+          "id": "950",
+          "name": "\u03A0. \u0391\u039B\u0395\u039E\u0397\u03A3"
         },
         {
           "id": "971",
@@ -7616,12 +7612,12 @@
           "name": "\u03A3. \u0393\u0399\u03A9\u03A4\u0397\u03A3"
         },
         {
-          "id": "997",
-          "name": "\u03A3. \u0393\u03A1\u0391\u039C\u039C\u0395\u039D\u039F\u03A3"
-        },
-        {
           "id": "309",
           "name": "\u03A3. \u03A3\u03A4\u0391\u039C\u0391\u03A4\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
+        },
+        {
+          "id": "997",
+          "name": "\u03A3. \u0393\u03A1\u0391\u039C\u039C\u0395\u039D\u039F\u03A3"
         },
         {
           "id": "934",
@@ -7638,10 +7634,6 @@
         {
           "id": "61",
           "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
-        },
-        {
-          "id": "4108",
-          "name": "\u03A7. \u03A7\u039F\u03A5\u0393\u0399\u0391\u0396\u039F\u03A3"
         },
         {
           "id": "953",
@@ -11203,10 +11195,6 @@
         {
           "id": "4529",
           "name": "A. Mitov"
-        },
-        {
-          "id": "360",
-          "name": "S. CHATZIKOS"
         }
       ],
       "courses": [
@@ -25723,10 +25711,6 @@
           "name": "\u0399. \u039A\u0391\u039B\u0391\u03AA\u03A4\u0396\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
         },
         {
-          "id": "16182",
-          "name": "\u0399. \u03A7\u03A1\u03A5\u03A3\u0399\u039D\u0391"
-        },
-        {
           "id": "3554",
           "name": "\u0399. \u03A3\u0399\u0394\u0397\u03A1\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
         },
@@ -26441,10 +26425,6 @@
         {
           "id": "2942",
           "name": "\u039D. \u0391\u039C\u0399\u039B\u0397\u03A4\u039F\u03A5"
-        },
-        {
-          "id": "4862",
-          "name": "\u039D. \u03A1\u0395\u039A\u039A\u0391"
         },
         {
           "id": "3519",
@@ -33765,6 +33745,10 @@
           "name": "\u039A. \u03A4\u0396\u0395\u039B\u0395\u03A0\u0397\u03A3"
         },
         {
+          "id": "16557",
+          "name": "\u039A. \u0391\u039D\u0394\u03A1\u0399\u039A\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
+        },
+        {
           "id": "1944",
           "name": "\u039B. \u039C\u0391\u0393\u039A\u0391\u039D\u0391\u03A1\u0397\u03A3"
         },
@@ -33935,6 +33919,10 @@
         {
           "id": "1436",
           "name": "\u03A3. \u039C\u03A0\u0391\u039B\u039B\u0391\u03A3"
+        },
+        {
+          "id": "16558",
+          "name": "\u03A3. \u03A0\u03A1\u039F\u03A6\u0397\u03A3"
         },
         {
           "id": "1298",
@@ -38592,10 +38580,6 @@
         {
           "id": "760",
           "name": "I. TRAJKOVIC"
-        },
-        {
-          "id": "360",
-          "name": "S. CHATZIKOS"
         }
       ],
       "courses": []
@@ -40710,8 +40694,8 @@
     },
     {
       "id": "344",
-      "name": "SUBCONTRACTORS - BRINKS",
-      "description": "SUBCONTRACTORS - BRINKS",
+      "name": "SUBCONTRACTORS - BRINKS / CGO",
+      "description": "SUBCONTRACTORS - BRINKS / CGO",
       "key": null,
       "price": "\u0026euro;0.00",
       "owner_id": "648",
@@ -40860,6 +40844,137 @@
         {
           "id": "553",
           "name": "Food Safety and Hygiene {GR} (GHT-FOOD (GR))"
+        }
+      ]
+    },
+    {
+      "id": "443",
+      "name": "SUBCONTRACTORS - BRINKS / GF",
+      "description": "SUBCONTRACTORS - BRINKS / Gulf Air",
+      "key": null,
+      "price": "\u0026euro;0.00",
+      "owner_id": "648",
+      "belongs_to_branch": "7",
+      "max_redemptions": null,
+      "redemptions_sofar": null,
+      "users": [
+        {
+          "id": "8998",
+          "name": "\u0391. \u03A6\u03A9\u03A4\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
+        },
+        {
+          "id": "16575",
+          "name": "\u0391. \u03A0\u0391\u03A0\u0391\u0394\u0391\u039A\u0397"
+        },
+        {
+          "id": "16563",
+          "name": "\u0391. \u0393\u0391\u039B\u0391\u03A1\u0397\u03A3"
+        },
+        {
+          "id": "16581",
+          "name": "\u0391. \u03A6\u03A1\u0391\u0393\u039A\u039F\u03A5\u039B\u0397\u03A3"
+        },
+        {
+          "id": "16571",
+          "name": "\u0391. \u039C\u03A0\u0399\u039A\u0391\u039A\u0397\u03A3"
+        },
+        {
+          "id": "16567",
+          "name": "\u0391. \u03A1\u039F\u0396\u0391\u039A\u0397"
+        },
+        {
+          "id": "16566",
+          "name": "\u0392. \u03A7\u0391\u0399\u0394\u0391"
+        },
+        {
+          "id": "8999",
+          "name": "\u0393. \u039B\u0399\u0392\u039F\u0393\u0399\u0391\u039D\u039D\u0397"
+        },
+        {
+          "id": "16577",
+          "name": "\u0394. \u0394\u0395\u039B\u0397\u039C\u0391\u03A1\u0399\u039D\u039F\u03A3"
+        },
+        {
+          "id": "16578",
+          "name": "\u0395. \u039A\u0395\u039B\u0395\u03A0\u039F\u03A5\u03A1\u0397"
+        },
+        {
+          "id": "9003",
+          "name": "\u0395. \u03A4\u03A3\u0395\u039A\u0391\u03A3"
+        },
+        {
+          "id": "16561",
+          "name": "\u0395. \u0392\u039F\u03A5\u039D\u0391\u03A4\u03A3\u039F\u03A5"
+        },
+        {
+          "id": "16576",
+          "name": "\u039A. \u039D\u03A4\u039F\u039B\u0399\u0391\u03A3"
+        },
+        {
+          "id": "9002",
+          "name": "\u039A. \u03A3\u0391\u039A\u0395\u039B\u039B\u0391\u03A1\u0399\u039F\u03A5"
+        },
+        {
+          "id": "16584",
+          "name": "\u039C. \u03A4\u03A3\u0399\u039B\u039F\u0392\u0399\u03A4\u0397"
+        },
+        {
+          "id": "16572",
+          "name": "\u039C. \u03A4\u03A3\u0399\u03A1\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
+        },
+        {
+          "id": "16573",
+          "name": "\u039D. \u0396\u039F\u03A5\u039C\u03A0\u039F\u03A5\u039B\u0397\u03A3"
+        },
+        {
+          "id": "16569",
+          "name": "\u03A0. \u03A0\u03A1\u0399\u039C\u0399\u039A\u03A5\u03A1\u0397\u03A3"
+        },
+        {
+          "id": "16565",
+          "name": "\u03A0. \u039A\u0399\u039F\u03A3\u0395\u039F\u0393\u039B\u039F\u03A5"
+        },
+        {
+          "id": "16580",
+          "name": "\u03A0. \u0394\u0397\u039C\u0397\u03A4\u03A1\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
+        },
+        {
+          "id": "16583",
+          "name": "\u03A3. \u039A\u039F\u03A5\u03A4\u03A3\u039F\u03A5\u039A\u0397"
+        },
+        {
+          "id": "16562",
+          "name": "\u03A3. \u039C\u0391\u039D\u03A4\u0391\u03A1\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
+        },
+        {
+          "id": "16574",
+          "name": "\u03A3. \u039A\u039F\u03A5\u039A\u0395\u039B\u0397\u03A3"
+        },
+        {
+          "id": "16564",
+          "name": "\u03A6. \u03A0\u039B\u0391\u03A4\u0391\u039D\u039F\u03A5"
+        },
+        {
+          "id": "16582",
+          "name": "\u03A7. \u039A\u0391\u039A\u039B\u0391\u039C\u0391\u039D\u0397\u03A3"
+        },
+        {
+          "id": "16568",
+          "name": "\u03A7. \u0392\u0397\u039A\u0391"
+        },
+        {
+          "id": "16570",
+          "name": "\u03A7. \u03A3\u0399\u0391\u039C\u03A0\u039F\u03A5\u039B\u0397"
+        }
+      ],
+      "courses": [
+        {
+          "id": "407",
+          "name": "Airside Safety Human Factors and SMS - Initial (GHT-SAFT (I))"
+        },
+        {
+          "id": "550",
+          "name": "Environmental Awareness {GR} (GHT-ENVA (GR))"
         }
       ]
     },
@@ -47888,6 +48003,10 @@
           "name": "\u039A. \u0391\u039D\u0391\u03A3\u03A4\u0391\u03A3\u0399\u039F\u03A5"
         },
         {
+          "id": "16557",
+          "name": "\u039A. \u0391\u039D\u0394\u03A1\u0399\u039A\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
+        },
+        {
           "id": "1117",
           "name": "\u039B. \u039C\u03A0\u0391\u039A\u0391\u03A1\u0397\u03A3"
         },
@@ -48708,6 +48827,10 @@
           "name": "\u03A3. \u03A3\u0399\u03A9\u03A1\u0397\u03A3"
         },
         {
+          "id": "16558",
+          "name": "\u03A3. \u03A0\u03A1\u039F\u03A6\u0397\u03A3"
+        },
+        {
           "id": "1258",
           "name": "\u03A3. \u039C\u03A0\u0391\u039B\u039B\u039F\u03A3"
         },
@@ -49350,10 +49473,6 @@
         {
           "id": "5538",
           "name": "\u0399. \u039A\u039F\u039B\u0395\u03A1\u039F\u03A3"
-        },
-        {
-          "id": "3672",
-          "name": "\u0399. \u0394\u0391\u03A3\u039A\u0391\u039B\u0391\u039A\u0397\u03A3"
         },
         {
           "id": "3127",
@@ -72255,7 +72374,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:38:37",
-      "last_update_on": "19/12/2026, 09:56:32",
+      "last_update_on": "21/12/2026, 12:27:50",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -72278,40 +72397,6 @@
       "custom_field_11": "Initial",
       "custom_field_16": "",
       "custom_field_17": "BG/GHB-DGR6 (R)",
-      "custom_field_18": "BG/GHB-DGR6 (Q)"
-    },
-    {
-      "id": "1302",
-      "name": "BG/DGR for Load Planners and Loading Supervisors - Initial {RQ}",
-      "code": "BG/GHB-DGR6 (Q)",
-      "category_id": "28",
-      "description": "\u003Cp\u003E\u003Cbr\u003E\u003C/p\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Cbr\u003E\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u0414\u043E\u0431\u0440\u0435 \u0434\u043E\u0448\u043B\u0438 \u0432 \u043A\u0443\u0440\u0441\u0430\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;color:rgb(0,0,0);\u0022\u003E\u041E\u043F\u0430\u0441\u043D\u0438 \u0442\u043E\u0432\u0430\u0440\u0438 \u0437\u0430 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0447\u0438\u0446\u0438 \u0438 \u043A\u043E\u043D\u0442\u0440\u043E\u043B \u043F\u0440\u0438 \u0442\u043E\u0432\u0430\u0440\u0435\u043D\u0435\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u0422\u043E\u0432\u0430 \u0435 \u043A\u0443\u0440\u0441, \u0432\u043E\u0434\u0435\u043D \u043E\u0442 \u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440, \u043F\u0440\u043E\u0432\u0435\u0436\u0434\u0430\u043D \u0432 \u043F\u0440\u0438\u0441\u044A\u0441\u0442\u0432\u0435\u043D\u0430 \u0438\u043B\u0438 \u0432\u0438\u0440\u0442\u0443\u0430\u043B\u043D\u0430 \u043A\u043B\u0430\u0441\u043D\u0430 \u0441\u0442\u0430\u044F. \u0412 \u0441\u043B\u0435\u0434\u0432\u0430\u0449\u0430\u0442\u0430 \u0441\u0442\u044A\u043F\u043A\u0430 \u0449\u0435 \u0431\u044A\u0434\u0435\u0442\u0435 \u043F\u043E\u0434\u043A\u0430\u043D\u0435\u043D\u0438 \u0434\u0430 \u0438\u0437\u0431\u0435\u0440\u0435\u0442\u0435 \u0441\u0435\u0441\u0438\u044F\u0442\u0430, \u043A\u043E\u044F\u0442\u043E \u0436\u0435\u043B\u0430\u0435\u0442\u0435 \u0434\u0430 \u043F\u043E\u0441\u0435\u0442\u0438\u0442\u0435. \u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u0412\u041D\u0418\u041C\u0410\u041D\u0418\u0415!\u003C/span\u003E \u0422\u0430\u0437\u0438 \u0441\u0442\u044A\u043F\u043A\u0430 \u043E\u0431\u0438\u043A\u043D\u043E\u0432\u0435\u043D\u043E \u0441\u0435 \u0438\u0437\u0432\u044A\u0440\u0448\u0432\u0430 \u043E\u0442 \u0432\u0430\u0448\u0438\u044F \u0440\u044A\u043A\u043E\u0432\u043E\u0434\u0438\u0442\u0435\u043B \u0438 \u0449\u0435 \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u0435 \u043E\u0442\u0434\u0435\u043B\u0435\u043D \u0438\u043C\u0435\u0439\u043B \u043E\u0442\u043D\u043E\u0441\u043D\u043E \u043A\u043E\u0433\u0430 \u0438 \u043A\u044A\u0434\u0435 \u0449\u0435 \u0441\u0435 \u043F\u0440\u043E\u0432\u0435\u0434\u0435 \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u0435\u0442\u043E.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003E\u0410\u043A\u043E \u0441\u0442\u0435 \u043D\u043E\u0432 \u0432 Goldair Handling, \u041E\u0442\u0434\u0435\u043B\u044A\u0442 \u0437\u0430 \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u0435 \u0449\u0435 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0438\u0440\u0430 \u0437\u0430\u043F\u0438\u0441\u0432\u0430\u043D\u0435\u0442\u043E \u0432\u0438 \u0432 \u043F\u043E\u0434\u0445\u043E\u0434\u044F\u0449\u0430\u0442\u0430 \u0441\u0435\u0441\u0438\u044F \u0438 \u0449\u0435 \u0431\u044A\u0434\u0435\u0442\u0435 \u0443\u0432\u0435\u0434\u043E\u043C\u0435\u043D\u0438 \u0441\u044A\u043E\u0442\u0432\u0435\u0442\u043D\u043E.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003E\u0417\u0430 \u0432\u0441\u044F\u043A\u0430\u043A\u0432\u0430 \u043F\u043E\u043C\u043E\u0449 \u0438\u043B\u0438 \u0432\u044A\u043F\u0440\u043E\u0441\u0438, \u043C\u043E\u043B\u044F, \u0441\u0432\u044A\u0440\u0436\u0435\u0442\u0435 \u0441\u0435 \u0441 \u043D\u0430\u0441:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u0422\u0435\u043B\u0435\u0444\u043E\u043D:\u003C/span\u003E \u002B359 885 056 683 (\u041F\u043E\u043D\u0435\u0434\u0435\u043B\u043D\u0438\u043A-\u041F\u0435\u0442\u044A\u043A 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u0418\u043C\u0435\u0439\u043B:\u003C/span\u003E training.bg@goldair-handling.bg\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003EWelcome to the course\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;color:rgb(0,0,0);\u0022\u003EDGR for Load Planners and Loading Supervisors\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003EThis is an instructor-led course conducted in either a live or virtual classroom setting. In the next step, you will be prompted to select the session you wish to attend.\u0026nbsp;\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EATTENTION!\u003C/span\u003E\u0026nbsp;This step is typically completed by your supervisor, and you will receive a separate email regarding when and where the training will take place.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003EIf you are new to Goldair Handling, the Training Department will arrange your enrollment in the appropriate session and you will be notified accordingly.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003EFor any assistance or questions please contact us:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EPhone:\u003C/span\u003E \u002B359 885 056 683 (availability Monday-Friday 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E training.bg@goldair-handling.bg\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E\u003C/div\u003E",
-      "price": "\u0026euro;0.00",
-      "status": "active",
-      "creation_date": "26/11/2025, 12:32:34",
-      "last_update_on": "18/12/2026, 17:05:35",
-      "creator_id": "4538",
-      "hide_from_catalog": "1",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1771331101_opasna-roba.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1771331102_opasna-roba.png",
-      "certification": "BG Certificate for Initial and Requalification only",
-      "certification_duration": "Forever",
-      "custom_field_2": "Critical",
-      "custom_field_4": "4",
-      "custom_field_5": "Goldair Handling",
-      "custom_field_6": "Training program complies with the requirements of IATA Dangerous Goods Training Guidance (function 7.6 and 7.4)",
-      "custom_field_7": "Refresher Training must be provided within 24 months",
-      "custom_field_9": "80%",
-      "custom_field_10": "ILT",
-      "custom_field_11": "Requalification",
-      "custom_field_16": "BG/GHB-DGR6 (I)",
-      "custom_field_17": "BG/GHB-DGR6 (R)",
       "custom_field_18": ""
     },
     {
@@ -72323,7 +72408,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:41:28",
-      "last_update_on": "18/12/2026, 17:05:28",
+      "last_update_on": "21/12/2026, 12:28:01",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "30",
@@ -72346,7 +72431,7 @@
       "custom_field_11": "Recurrent/Refresher",
       "custom_field_16": "BG/GHB-DGR6 (I)",
       "custom_field_17": "",
-      "custom_field_18": "BG/GHB-DGR6 (Q)"
+      "custom_field_18": ""
     },
     {
       "id": "904",
@@ -72357,7 +72442,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:33:17",
-      "last_update_on": "19/12/2026, 09:54:56",
+      "last_update_on": "21/12/2026, 12:18:22",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -72493,7 +72578,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "26/11/2025, 12:52:04",
-      "last_update_on": "18/12/2026, 17:02:21",
+      "last_update_on": "21/12/2026, 12:14:31",
       "creator_id": "4538",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -72527,7 +72612,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:21:35",
-      "last_update_on": "18/12/2026, 17:02:44",
+      "last_update_on": "21/12/2026, 12:12:44",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "30",
@@ -72969,7 +73054,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "26/11/2025, 16:26:18",
-      "last_update_on": "04/11/2026, 10:45:58",
+      "last_update_on": "21/12/2026, 16:43:11",
       "creator_id": "460",
       "hide_from_catalog": "0",
       "time_limit": "0",
@@ -73071,7 +73156,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 16:11:07",
-      "last_update_on": "08/06/2026, 09:38:14",
+      "last_update_on": "21/12/2026, 15:45:09",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -77831,7 +77916,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "21/02/2025, 11:29:40",
-      "last_update_on": "19/12/2026, 08:51:18",
+      "last_update_on": "21/12/2026, 10:24:57",
       "creator_id": "648",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -79157,7 +79242,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "30/03/2026, 12:35:33",
-      "last_update_on": "05/05/2026, 09:04:39",
+      "last_update_on": "21/12/2026, 15:52:21",
       "creator_id": "3972",
       "hide_from_catalog": "1",
       "time_limit": "30",
@@ -83467,40 +83552,6 @@
       "custom_field_18": ""
     },
     {
-      "id": "1918",
-      "name": "DGR4 Self Study {GR}",
-      "code": "CY/SSD-DGR4 GR",
-      "category_id": "42",
-      "description": "",
-      "price": "\u0026euro;0.00",
-      "status": "active",
-      "creation_date": "23/11/2026, 13:21:43",
-      "last_update_on": "23/11/2026, 13:23:17",
-      "creator_id": "460",
-      "hide_from_catalog": "1",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "certification": null,
-      "certification_duration": null,
-      "custom_field_2": "Time-Limited Must Do",
-      "custom_field_4": "",
-      "custom_field_5": "",
-      "custom_field_6": "",
-      "custom_field_7": "",
-      "custom_field_9": "",
-      "custom_field_10": "e-Learning",
-      "custom_field_11": "Main",
-      "custom_field_16": "",
-      "custom_field_17": "",
-      "custom_field_18": ""
-    },
-    {
       "id": "1977",
       "name": "DGR4 Self Study {GR}",
       "code": "SSD-DGR4 (GR)",
@@ -83520,6 +83571,40 @@
       "shared_url": "",
       "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1797411817_Self_Study.png",
       "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1797411819_Self_Study.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": "Time-Limited Must Do",
+      "custom_field_4": "",
+      "custom_field_5": "",
+      "custom_field_6": "",
+      "custom_field_7": "",
+      "custom_field_9": "",
+      "custom_field_10": "e-Learning",
+      "custom_field_11": "Main",
+      "custom_field_16": "",
+      "custom_field_17": "",
+      "custom_field_18": ""
+    },
+    {
+      "id": "1918",
+      "name": "DGR4 Self Study {GR}",
+      "code": "CY/SSD-DGR4 GR",
+      "category_id": "42",
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "active",
+      "creation_date": "23/11/2026, 13:21:43",
+      "last_update_on": "23/11/2026, 13:23:17",
+      "creator_id": "460",
+      "hide_from_catalog": "1",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
       "certification": null,
       "certification_duration": null,
       "custom_field_2": "Time-Limited Must Do",
@@ -86773,7 +86858,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "30/12/2025, 17:47:16",
-      "last_update_on": "16/01/2026, 16:41:49",
+      "last_update_on": "21/12/2026, 15:41:56",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -89085,7 +89170,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "04/11/2025, 13:54:45",
-      "last_update_on": "31/03/2026, 15:45:53",
+      "last_update_on": "21/12/2026, 16:36:05",
       "creator_id": "60",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -89119,7 +89204,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "04/11/2025, 14:04:53",
-      "last_update_on": "31/03/2026, 15:46:07",
+      "last_update_on": "21/12/2026, 16:38:56",
       "creator_id": "60",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -89221,7 +89306,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "24/07/2024, 00:12:39",
-      "last_update_on": "16/01/2026, 16:51:49",
+      "last_update_on": "21/12/2026, 16:56:30",
       "creator_id": "60",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -89255,7 +89340,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "12/07/2024, 15:16:50",
-      "last_update_on": "16/01/2026, 16:52:38",
+      "last_update_on": "21/12/2026, 17:04:50",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -89289,7 +89374,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "08/05/2024, 13:36:08",
-      "last_update_on": "19/01/2026, 15:09:51",
+      "last_update_on": "21/12/2026, 13:37:20",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -89323,7 +89408,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "22/07/2024, 00:49:23",
-      "last_update_on": "30/03/2026, 12:24:19",
+      "last_update_on": "21/12/2026, 17:08:13",
       "creator_id": "60",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -89357,7 +89442,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "08/05/2024, 13:36:08",
-      "last_update_on": "31/03/2026, 14:30:21",
+      "last_update_on": "21/12/2026, 17:13:53",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -89961,210 +90046,6 @@
       "custom_field_18": ""
     },
     {
-      "id": "1664",
-      "name": "New course",
-      "code": "",
-      "category_id": null,
-      "description": "",
-      "price": "\u0026euro;0.00",
-      "status": "inactive",
-      "creation_date": "05/02/2026, 14:44:55",
-      "last_update_on": "05/02/2026, 14:44:55",
-      "creator_id": "840",
-      "hide_from_catalog": "0",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "certification": null,
-      "certification_duration": null,
-      "custom_field_2": null,
-      "custom_field_4": null,
-      "custom_field_5": null,
-      "custom_field_6": null,
-      "custom_field_7": null,
-      "custom_field_9": null,
-      "custom_field_10": null,
-      "custom_field_11": null,
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
-    },
-    {
-      "id": "1657",
-      "name": "New course",
-      "code": "",
-      "category_id": null,
-      "description": "",
-      "price": "\u0026euro;0.00",
-      "status": "inactive",
-      "creation_date": "02/02/2026, 15:06:04",
-      "last_update_on": "02/02/2026, 15:06:04",
-      "creator_id": "840",
-      "hide_from_catalog": "0",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "certification": null,
-      "certification_duration": null,
-      "custom_field_2": null,
-      "custom_field_4": null,
-      "custom_field_5": null,
-      "custom_field_6": null,
-      "custom_field_7": null,
-      "custom_field_9": null,
-      "custom_field_10": null,
-      "custom_field_11": null,
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
-    },
-    {
-      "id": "1665",
-      "name": "New course",
-      "code": "",
-      "category_id": null,
-      "description": "",
-      "price": "\u0026euro;0.00",
-      "status": "inactive",
-      "creation_date": "10/02/2026, 16:14:33",
-      "last_update_on": "10/02/2026, 16:14:33",
-      "creator_id": "3972",
-      "hide_from_catalog": "0",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "certification": null,
-      "certification_duration": null,
-      "custom_field_2": null,
-      "custom_field_4": null,
-      "custom_field_5": null,
-      "custom_field_6": null,
-      "custom_field_7": null,
-      "custom_field_9": null,
-      "custom_field_10": null,
-      "custom_field_11": null,
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
-    },
-    {
-      "id": "1643",
-      "name": "New course",
-      "code": "",
-      "category_id": null,
-      "description": "",
-      "price": "\u0026euro;0.00",
-      "status": "inactive",
-      "creation_date": "21/01/2026, 15:23:46",
-      "last_update_on": "21/01/2026, 15:23:46",
-      "creator_id": "4042",
-      "hide_from_catalog": "0",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "certification": null,
-      "certification_duration": null,
-      "custom_field_2": null,
-      "custom_field_4": null,
-      "custom_field_5": null,
-      "custom_field_6": null,
-      "custom_field_7": null,
-      "custom_field_9": null,
-      "custom_field_10": null,
-      "custom_field_11": null,
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
-    },
-    {
-      "id": "1642",
-      "name": "New course",
-      "code": "",
-      "category_id": null,
-      "description": "",
-      "price": "\u0026euro;0.00",
-      "status": "inactive",
-      "creation_date": "21/01/2026, 15:21:22",
-      "last_update_on": "21/01/2026, 15:21:22",
-      "creator_id": "4042",
-      "hide_from_catalog": "0",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "certification": null,
-      "certification_duration": null,
-      "custom_field_2": null,
-      "custom_field_4": null,
-      "custom_field_5": null,
-      "custom_field_6": null,
-      "custom_field_7": null,
-      "custom_field_9": null,
-      "custom_field_10": null,
-      "custom_field_11": null,
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
-    },
-    {
-      "id": "1632",
-      "name": "New course",
-      "code": "",
-      "category_id": null,
-      "description": "",
-      "price": "\u0026euro;0.00",
-      "status": "inactive",
-      "creation_date": "14/01/2026, 13:18:36",
-      "last_update_on": "14/01/2026, 13:18:36",
-      "creator_id": "1",
-      "hide_from_catalog": "0",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "certification": null,
-      "certification_duration": null,
-      "custom_field_2": null,
-      "custom_field_4": null,
-      "custom_field_5": null,
-      "custom_field_6": null,
-      "custom_field_7": null,
-      "custom_field_9": null,
-      "custom_field_10": null,
-      "custom_field_11": null,
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
-    },
-    {
       "id": "1534",
       "name": "New course",
       "code": "",
@@ -90233,16 +90114,16 @@
       "custom_field_18": null
     },
     {
-      "id": "1947",
+      "id": "1632",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "10/12/2026, 10:17:46",
-      "last_update_on": "10/12/2026, 10:17:46",
-      "creator_id": "64",
+      "creation_date": "14/01/2026, 13:18:36",
+      "last_update_on": "14/01/2026, 13:18:36",
+      "creator_id": "1",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -90267,83 +90148,15 @@
       "custom_field_18": null
     },
     {
-      "id": "1953",
+      "id": "1642",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "10/12/2026, 12:32:56",
-      "last_update_on": "10/12/2026, 12:32:56",
-      "creator_id": "460",
-      "hide_from_catalog": "0",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "certification": null,
-      "certification_duration": null,
-      "custom_field_2": null,
-      "custom_field_4": null,
-      "custom_field_5": null,
-      "custom_field_6": null,
-      "custom_field_7": null,
-      "custom_field_9": null,
-      "custom_field_10": null,
-      "custom_field_11": null,
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
-    },
-    {
-      "id": "1935",
-      "name": "New course",
-      "code": "",
-      "category_id": null,
-      "description": "",
-      "price": "\u0026euro;0.00",
-      "status": "inactive",
-      "creation_date": "03/12/2026, 10:19:59",
-      "last_update_on": "03/12/2026, 10:19:59",
-      "creator_id": "62",
-      "hide_from_catalog": "0",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
-      "certification": null,
-      "certification_duration": null,
-      "custom_field_2": null,
-      "custom_field_4": null,
-      "custom_field_5": null,
-      "custom_field_6": null,
-      "custom_field_7": null,
-      "custom_field_9": null,
-      "custom_field_10": null,
-      "custom_field_11": null,
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
-    },
-    {
-      "id": "1904",
-      "name": "New course",
-      "code": "",
-      "category_id": null,
-      "description": "",
-      "price": "\u0026euro;0.00",
-      "status": "inactive",
-      "creation_date": "05/11/2026, 12:07:03",
-      "last_update_on": "05/11/2026, 12:07:03",
+      "creation_date": "21/01/2026, 15:21:22",
+      "last_update_on": "21/01/2026, 15:21:22",
       "creator_id": "4042",
       "hide_from_catalog": "0",
       "time_limit": "0",
@@ -90369,16 +90182,16 @@
       "custom_field_18": null
     },
     {
-      "id": "1906",
+      "id": "1643",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "06/11/2026, 10:34:57",
-      "last_update_on": "06/11/2026, 10:34:57",
-      "creator_id": "460",
+      "creation_date": "21/01/2026, 15:23:46",
+      "last_update_on": "21/01/2026, 15:23:46",
+      "creator_id": "4042",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -90403,16 +90216,16 @@
       "custom_field_18": null
     },
     {
-      "id": "1908",
+      "id": "1657",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "06/11/2026, 14:06:14",
-      "last_update_on": "06/11/2026, 14:06:14",
-      "creator_id": "460",
+      "creation_date": "02/02/2026, 15:06:04",
+      "last_update_on": "02/02/2026, 15:06:04",
+      "creator_id": "840",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -90437,16 +90250,16 @@
       "custom_field_18": null
     },
     {
-      "id": "1916",
+      "id": "1664",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "20/11/2026, 14:17:39",
-      "last_update_on": "20/11/2026, 14:17:39",
-      "creator_id": "62",
+      "creation_date": "05/02/2026, 14:44:55",
+      "last_update_on": "05/02/2026, 14:44:55",
+      "creator_id": "840",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -90471,16 +90284,50 @@
       "custom_field_18": null
     },
     {
-      "id": "1993",
+      "id": "1665",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "17/12/2026, 16:54:37",
-      "last_update_on": "17/12/2026, 16:54:37",
-      "creator_id": "62",
+      "creation_date": "10/02/2026, 16:14:33",
+      "last_update_on": "10/02/2026, 16:14:33",
+      "creator_id": "3972",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
+      "id": "2009",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "21/12/2026, 15:34:12",
+      "last_update_on": "21/12/2026, 15:34:12",
+      "creator_id": "4042",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -90539,6 +90386,108 @@
       "custom_field_18": null
     },
     {
+      "id": "1993",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "17/12/2026, 16:54:37",
+      "last_update_on": "17/12/2026, 16:54:37",
+      "creator_id": "62",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
+      "id": "1953",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "10/12/2026, 12:32:56",
+      "last_update_on": "10/12/2026, 12:32:56",
+      "creator_id": "460",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
+      "id": "1947",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "10/12/2026, 10:17:46",
+      "last_update_on": "10/12/2026, 10:17:46",
+      "creator_id": "64",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
       "id": "1982",
       "name": "New course",
       "code": "",
@@ -90549,6 +90498,40 @@
       "creation_date": "16/12/2026, 13:23:07",
       "last_update_on": "16/12/2026, 13:23:07",
       "creator_id": "1",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
+      "id": "1935",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "03/12/2026, 10:19:59",
+      "last_update_on": "03/12/2026, 10:19:59",
+      "creator_id": "62",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -91569,6 +91552,142 @@
       "creation_date": "30/10/2026, 11:39:59",
       "last_update_on": "30/10/2026, 11:39:59",
       "creator_id": "4042",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
+      "id": "1904",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "05/11/2026, 12:07:03",
+      "last_update_on": "05/11/2026, 12:07:03",
+      "creator_id": "4042",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
+      "id": "1906",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "06/11/2026, 10:34:57",
+      "last_update_on": "06/11/2026, 10:34:57",
+      "creator_id": "460",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
+      "id": "1908",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "06/11/2026, 14:06:14",
+      "last_update_on": "06/11/2026, 14:06:14",
+      "creator_id": "460",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
+      "id": "1916",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "20/11/2026, 14:17:39",
+      "last_update_on": "20/11/2026, 14:17:39",
+      "creator_id": "62",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -93165,7 +93284,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "08/05/2024, 13:36:08",
-      "last_update_on": "25/05/2026, 11:24:46",
+      "last_update_on": "21/12/2026, 13:26:50",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -95273,7 +95392,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "14/11/2025, 10:45:55",
-      "last_update_on": "21/01/2026, 14:00:04",
+      "last_update_on": "21/12/2026, 16:41:14",
       "creator_id": "648",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -95341,7 +95460,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "14/05/2025, 09:17:07",
-      "last_update_on": "21/01/2026, 14:01:53",
+      "last_update_on": "21/12/2026, 15:53:01",
       "creator_id": "460",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -97517,7 +97636,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "03/06/2024, 11:51:58",
-      "last_update_on": "10/09/2026, 10:48:51",
+      "last_update_on": "21/12/2026, 11:47:10",
       "creator_id": "3",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -97551,7 +97670,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "07/10/2025, 18:16:16",
-      "last_update_on": "21/09/2026, 13:14:32",
+      "last_update_on": "21/12/2026, 11:46:11",
       "creator_id": "3",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -97585,7 +97704,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "23/03/2026, 10:07:09",
-      "last_update_on": "21/09/2026, 13:14:40",
+      "last_update_on": "21/12/2026, 11:45:50",
       "creator_id": "4042",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -97619,7 +97738,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "23/03/2026, 10:11:24",
-      "last_update_on": "10/09/2026, 10:50:49",
+      "last_update_on": "21/12/2026, 11:46:50",
       "creator_id": "4042",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -97653,7 +97772,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "08/10/2025, 12:18:24",
-      "last_update_on": "16/11/2026, 14:23:46",
+      "last_update_on": "21/12/2026, 11:42:19",
       "creator_id": "3",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -97687,7 +97806,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "08/05/2024, 13:36:06",
-      "last_update_on": "10/11/2026, 11:23:52",
+      "last_update_on": "21/12/2026, 11:43:22",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -97721,7 +97840,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "08/05/2024, 13:36:06",
-      "last_update_on": "06/11/2026, 16:15:05",
+      "last_update_on": "21/12/2026, 11:45:20",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -97755,7 +97874,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "06/10/2025, 16:26:24",
-      "last_update_on": "10/09/2026, 10:47:41",
+      "last_update_on": "21/12/2026, 11:48:11",
       "creator_id": "3",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -98367,7 +98486,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "08/05/2024, 13:36:08",
-      "last_update_on": "04/05/2026, 16:02:01",
+      "last_update_on": "21/12/2026, 15:32:34",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -98383,14 +98502,14 @@
       "custom_field_2": "General",
       "custom_field_4": "2",
       "custom_field_5": "Goldair Handling",
-      "custom_field_6": null,
-      "custom_field_7": null,
+      "custom_field_6": "",
+      "custom_field_7": "",
       "custom_field_9": "N/A",
       "custom_field_10": "e-Learning",
       "custom_field_11": "Main",
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
+      "custom_field_16": "",
+      "custom_field_17": "",
+      "custom_field_18": ""
     },
     {
       "id": "1129",
@@ -99106,12 +99225,6 @@
       "course_id": "1276",
       "prerequisite_course_id": "1275",
       "prerequisite_course_name": "BG/De/Anti-icing of Aircraft on the Ground - Initial (BG/GHB-ICET (I))",
-      "prerequisite_rule_set": "1"
-    },
-    {
-      "course_id": "1302",
-      "prerequisite_course_id": "906",
-      "prerequisite_course_name": "BG/DGR for Load Planners and Loading Supervisors - Initial (BG/GHB-DGR6 (I))",
       "prerequisite_rule_set": "1"
     },
     {
