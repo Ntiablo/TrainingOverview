@@ -434,6 +434,73 @@
       ]
     },
     {
+      "id": "444",
+      "name": "AIR-CGO (HO)",
+      "description": "Staff assigned Cargo Duties for HO",
+      "key": null,
+      "price": "\u0026euro;0.00",
+      "owner_id": "648",
+      "belongs_to_branch": "1",
+      "max_redemptions": null,
+      "redemptions_sofar": null,
+      "users": [
+        {
+          "id": "638",
+          "name": "\u0391. \u039B\u03A5\u039C\u03A0\u0395\u03A1\u0399\u0394\u0397\u03A3"
+        },
+        {
+          "id": "198",
+          "name": "\u0394. \u039A\u039F\u039C\u039D\u0397\u039D\u039F\u03A3 \u03A6\u03A9\u039A\u0399\u0391\u039D\u039F\u03A3"
+        },
+        {
+          "id": "893",
+          "name": "\u0395. \u0395\u03A5\u0391\u0393\u0393\u0395\u039B\u0391\u039A\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
+        },
+        {
+          "id": "1862",
+          "name": "\u039A. \u0396\u03A9\u0393\u03A1\u0391\u03A6\u039F\u03A3"
+        },
+        {
+          "id": "99",
+          "name": "\u039C. \u0391\u0393\u0393\u0395\u039B\u0391\u039A\u0397\u03A3"
+        },
+        {
+          "id": "366",
+          "name": "\u039C. \u03A8\u0391\u03A1\u0399\u0391\u039D\u039F\u03A3"
+        },
+        {
+          "id": "8002",
+          "name": "\u039D. \u039A\u03A9\u039D\u03A3\u03A4\u0391\u039D\u03A4\u0399\u039D\u0391\u039A\u039F\u03A3"
+        },
+        {
+          "id": "3593",
+          "name": "\u039F. \u039D\u0395\u0396\u0391"
+        },
+        {
+          "id": "1224",
+          "name": "\u03A3. \u03A4\u03A3\u0391\u039A\u0399\u03A1\u0397\u03A3"
+        },
+        {
+          "id": "117",
+          "name": "\u03A3. \u0392\u0391\u0396\u0399\u039D\u03A4\u0391\u03A1\u0397\u03A3"
+        },
+        {
+          "id": "335",
+          "name": "\u03A3. \u03A4\u03A3\u0399\u039F\u03A5\u039D\u0397\u03A3"
+        },
+        {
+          "id": "154",
+          "name": "\u03A7. \u0394\u03A1\u0391\u0393\u0391\u039D\u0399\u0393\u039F\u03A3"
+        }
+      ],
+      "courses": [
+        {
+          "id": "2010",
+          "name": "HO - Operation Specifications of Unitized Cargo (AIR-HO/CGO)"
+        }
+      ]
+    },
+    {
       "id": "16",
       "name": "AIR-CGO ADR (LH)",
       "description": "Staff with ADR License for LH",
@@ -6809,10 +6876,6 @@
           "name": "\u03A4. \u039A\u039B\u0391\u03A5\u0394\u0399\u0391\u039D\u039F\u03A3-\u03A3\u0391\u039F\u03A5\u03A4\u03A3\u0397\u03A3"
         },
         {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
-        },
-        {
           "id": "1110",
           "name": "\u03A7. \u03A0\u03A1\u0395\u039A\u0391\u03A3"
         }
@@ -7233,16 +7296,16 @@
           "name": "\u039A. \u03A0\u0391\u039B\u0391\u0399\u039F\u039B\u039F\u0393\u039F\u03A5"
         },
         {
+          "id": "6120",
+          "name": "\u039A. \u0391\u03A1\u0391\u039C\u03A0\u0391\u03A4\u0396\u0397\u03A3"
+        },
+        {
           "id": "984",
           "name": "\u039A. \u03A4\u03A3\u0391\u0393\u039A\u0391\u03A1\u0391\u039A\u0397\u03A3"
         },
         {
           "id": "4062",
           "name": "\u039A. \u039D\u03A4\u0391\u03A3\u039A\u0391\u03A3"
-        },
-        {
-          "id": "6120",
-          "name": "\u039A. \u0391\u03A1\u0391\u039C\u03A0\u0391\u03A4\u0396\u0397\u03A3"
         },
         {
           "id": "970",
@@ -7291,10 +7354,6 @@
         {
           "id": "997",
           "name": "\u03A3. \u0393\u03A1\u0391\u039C\u039C\u0395\u039D\u039F\u03A3"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         }
       ],
       "courses": [
@@ -7488,32 +7547,20 @@
           "name": "\u039A. \u03A7\u0391\u03A1\u03A7\u0391\u039D\u03A4\u0397"
         },
         {
-          "id": "962",
-          "name": "\u039A. \u0396\u0399\u0391\u039A\u0391\u039D\u039F\u03A3"
-        },
-        {
           "id": "980",
           "name": "\u039A. \u03A6\u0399\u039B\u0399\u03A0\u03A0\u0391\u039A\u0397\u03A3"
         },
         {
-          "id": "984",
-          "name": "\u039A. \u03A4\u03A3\u0391\u0393\u039A\u0391\u03A1\u0391\u039A\u0397\u03A3"
+          "id": "962",
+          "name": "\u039A. \u0396\u0399\u0391\u039A\u0391\u039D\u039F\u03A3"
         },
         {
           "id": "2418",
           "name": "\u039A. \u039C\u03A0\u039F\u03A5\u0394\u03A1\u039F\u039D\u0399\u039A\u039F\u039B\u0391\u03A3"
         },
         {
-          "id": "970",
-          "name": "\u039A. \u039C\u03A0\u039F\u03A5\u0396\u0399\u0391\u039D\u039F\u03A3"
-        },
-        {
           "id": "8397",
           "name": "\u039A. \u03A6\u0399\u039D\u0395\u03A3"
-        },
-        {
-          "id": "4062",
-          "name": "\u039A. \u039D\u03A4\u0391\u03A3\u039A\u0391\u03A3"
         },
         {
           "id": "3700",
@@ -7524,16 +7571,28 @@
           "name": "\u039A. \u03A3\u03A4\u0391\u039C\u0391\u03A4\u039F\u0393\u039B\u039F\u03A5"
         },
         {
+          "id": "970",
+          "name": "\u039A. \u039C\u03A0\u039F\u03A5\u0396\u0399\u0391\u039D\u039F\u03A3"
+        },
+        {
+          "id": "4062",
+          "name": "\u039A. \u039D\u03A4\u0391\u03A3\u039A\u0391\u03A3"
+        },
+        {
+          "id": "984",
+          "name": "\u039A. \u03A4\u03A3\u0391\u0393\u039A\u0391\u03A1\u0391\u039A\u0397\u03A3"
+        },
+        {
           "id": "345",
           "name": "\u039A. \u03A6\u0399\u039B\u0399\u03A0\u03A0\u039F\u03A5"
         },
         {
-          "id": "3295",
-          "name": "\u039C. \u039B\u0399\u0391\u039C\u0391\u039A\u0397"
-        },
-        {
           "id": "993",
           "name": "\u039C. \u039A\u039B\u0391\u03A5\u0394\u0399\u0391\u039D\u039F\u03A5-\u03A3\u0391\u039F\u03A5\u03A4\u03A3\u0397"
+        },
+        {
+          "id": "3295",
+          "name": "\u039C. \u039B\u0399\u0391\u039C\u0391\u039A\u0397"
         },
         {
           "id": "243",
@@ -7544,12 +7603,12 @@
           "name": "\u039C. \u039A\u0395\u03A1\u0391\u039C\u0391\u03A1\u0397"
         },
         {
-          "id": "977",
-          "name": "\u039C. \u03A3\u039A\u039F\u03A5\u03A1\u0391\u03A3"
-        },
-        {
           "id": "8610",
           "name": "\u039C. \u0391\u039B\u0395\u039E\u0391\u039A\u0397\u03A3"
+        },
+        {
+          "id": "977",
+          "name": "\u039C. \u03A3\u039A\u039F\u03A5\u03A1\u0391\u03A3"
         },
         {
           "id": "949",
@@ -7576,16 +7635,16 @@
           "name": "\u03A0. \u039B\u0395\u0392\u0395\u039D\u03A4\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
         },
         {
+          "id": "950",
+          "name": "\u03A0. \u0391\u039B\u0395\u039E\u0397\u03A3"
+        },
+        {
           "id": "1077",
           "name": "\u03A0. \u0393\u0391\u0392\u0391\u039B\u0391\u03A3"
         },
         {
           "id": "974",
           "name": "\u03A0. \u039A\u039F\u03A5\u03A4\u03A1\u039F\u03A4\u03A3\u0399\u039F\u03A3"
-        },
-        {
-          "id": "950",
-          "name": "\u03A0. \u0391\u039B\u0395\u039E\u0397\u03A3"
         },
         {
           "id": "971",
@@ -7608,16 +7667,16 @@
           "name": "\u03A3. \u039A\u039B\u0395\u0399\u03A3\u039F\u03A5\u03A1\u0397\u03A3"
         },
         {
-          "id": "4795",
-          "name": "\u03A3. \u0393\u0399\u03A9\u03A4\u0397\u03A3"
-        },
-        {
           "id": "309",
           "name": "\u03A3. \u03A3\u03A4\u0391\u039C\u0391\u03A4\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
         },
         {
           "id": "997",
           "name": "\u03A3. \u0393\u03A1\u0391\u039C\u039C\u0395\u039D\u039F\u03A3"
+        },
+        {
+          "id": "4795",
+          "name": "\u03A3. \u0393\u0399\u03A9\u03A4\u0397\u03A3"
         },
         {
           "id": "934",
@@ -7630,10 +7689,6 @@
         {
           "id": "194",
           "name": "\u03A4. \u039A\u039B\u0391\u03A5\u0394\u0399\u0391\u039D\u039F\u03A3-\u03A3\u0391\u039F\u03A5\u03A4\u03A3\u0397\u03A3"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         },
         {
           "id": "953",
@@ -37056,10 +37111,6 @@
           "name": "\u0393. \u039A\u039F\u039D\u03A4\u039F\u03A3"
         },
         {
-          "id": "1029",
-          "name": "\u0393. \u039A\u039F\u03A5\u03A1\u039C\u039F\u03A5\u039B\u0391\u039A\u0397\u03A3"
-        },
-        {
           "id": "1044",
           "name": "\u0393. \u0394\u0391\u0393\u039A\u03A9\u039D\u0391\u039A\u0397\u03A3"
         },
@@ -37838,10 +37889,6 @@
         {
           "id": "2885",
           "name": "\u03A4. \u0393\u039A\u039F\u03A5\u039D\u03A4\u0397\u03A3"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         },
         {
           "id": "5640",
@@ -40077,20 +40124,20 @@
           "name": "\u039C. \u039A\u0391\u03A4\u03A3\u0399\u039A\u0391\u039D\u0394\u0391\u03A1\u0391\u039A\u0397"
         },
         {
-          "id": "112",
-          "name": "\u039C. \u0391\u039E\u0399\u03A9\u03A4\u039F\u03A5"
-        },
-        {
           "id": "124",
           "name": "\u039C. \u0392\u0395\u03A4\u03A4\u0391"
+        },
+        {
+          "id": "141",
+          "name": "\u039C. \u0393\u0399\u039F\u03A5\u03A1\u0395\u039B\u0397"
         },
         {
           "id": "4903",
           "name": "\u039C. \u0396\u03A9\u03A4\u039F\u03A5"
         },
         {
-          "id": "141",
-          "name": "\u039C. \u0393\u0399\u039F\u03A5\u03A1\u0395\u039B\u0397"
+          "id": "112",
+          "name": "\u039C. \u0391\u039E\u0399\u03A9\u03A4\u039F\u03A5"
         },
         {
           "id": "192",
@@ -40127,10 +40174,6 @@
         {
           "id": "194",
           "name": "\u03A4. \u039A\u039B\u0391\u03A5\u0394\u0399\u0391\u039D\u039F\u03A3-\u03A3\u0391\u039F\u03A5\u03A4\u03A3\u0397\u03A3"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         },
         {
           "id": "341",
@@ -41325,6 +41368,10 @@
           "name": "\u0399. \u03A0\u039F\u03A5\u039B\u0399\u039F\u03A3"
         },
         {
+          "id": "8772",
+          "name": "\u039A. \u039E\u0395\u039D\u0399\u039A\u0391\u039A\u0397"
+        },
+        {
           "id": "16065",
           "name": "\u039A. \u0391\u0394\u0391\u039C\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
         },
@@ -41351,6 +41398,10 @@
         {
           "id": "16018",
           "name": "\u03A0. \u039B\u0391\u03A8\u0391\u03A4\u0397"
+        },
+        {
+          "id": "11972",
+          "name": "\u03A0. \u0399\u0391\u039A\u03A9\u0392\u0399\u0394\u039F\u03A5"
         },
         {
           "id": "8735",
@@ -41454,6 +41505,10 @@
           "name": "X. PRANVERA"
         },
         {
+          "id": "16590",
+          "name": "\u0391. \u039D\u0391\u03A3\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
+        },
+        {
           "id": "8767",
           "name": "\u0391. \u039D\u0399\u039A\u039F\u039B\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
         },
@@ -41544,12 +41599,16 @@
           "name": "S. IHEAGWAM"
         },
         {
+          "id": "8736",
+          "name": "\u0391. \u0398\u0395\u039F\u0394\u03A9\u03A1\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
+        },
+        {
           "id": "8720",
           "name": "\u0391. \u0391\u0398\u0391\u039D\u0391\u03A3\u0399\u039F\u03A5"
         },
         {
-          "id": "8736",
-          "name": "\u0391. \u0398\u0395\u039F\u0394\u03A9\u03A1\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
+          "id": "8795",
+          "name": "\u0391. \u03A3\u03A0\u0399\u039D\u0397"
         },
         {
           "id": "8783",
@@ -41612,6 +41671,10 @@
           "name": "\u0399. \u0392\u039F\u03A5\u03A4\u03A3\u0391"
         },
         {
+          "id": "16591",
+          "name": "\u0399. \u0394\u0397\u039C\u03A0\u0395\u03A4\u03A1\u039F\u03A5"
+        },
+        {
           "id": "8797",
           "name": "\u039A. \u03A4\u0396\u0399\u039A\u0399\u03A1\u0399"
         },
@@ -41620,12 +41683,12 @@
           "name": "\u039B. \u039A\u03A5\u03A1\u0399\u039C\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
         },
         {
-          "id": "15803",
-          "name": "\u039C. \u039A\u039F\u03A5\u03A1\u03A4\u0396\u039F\u03A5\u039B\u0397"
-        },
-        {
           "id": "8731",
           "name": "\u039C. \u0394\u0397\u039C\u0397\u03A4\u03A1\u0399\u039F\u03A5"
+        },
+        {
+          "id": "15803",
+          "name": "\u039C. \u039A\u039F\u03A5\u03A1\u03A4\u0396\u039F\u03A5\u039B\u0397"
         },
         {
           "id": "8759",
@@ -43406,10 +43469,6 @@
           "name": "\u03A3. \u0396\u0391\u0392\u0399\u03A4\u03A3\u0391\u039D\u039F\u03A3"
         },
         {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
-        },
-        {
           "id": "972",
           "name": "\u03A6. \u039C\u039F\u03A1\u03A4\u0396\u039F\u03A5"
         },
@@ -43783,10 +43842,6 @@
           "name": "\u039C. \u03A4\u03A3\u0399\u039A\u039F\u03A5\u0394\u0391\u039A\u0397"
         },
         {
-          "id": "3657",
-          "name": "\u039C. \u039C\u0391\u039B\u039B\u0399\u03A9\u03A4\u0391\u039A\u0397"
-        },
-        {
           "id": "3369",
           "name": "\u039C. \u03A3\u03A4\u0391\u03A6\u0399\u0394\u0391"
         },
@@ -43797,6 +43852,10 @@
         {
           "id": "141",
           "name": "\u039C. \u0393\u0399\u039F\u03A5\u03A1\u0395\u039B\u0397"
+        },
+        {
+          "id": "3657",
+          "name": "\u039C. \u039C\u0391\u039B\u039B\u0399\u03A9\u03A4\u0391\u039A\u0397"
         },
         {
           "id": "3212",
@@ -43817,10 +43876,6 @@
         {
           "id": "3136",
           "name": "\u03A3. \u039F\u0399\u039A\u039F\u039D\u039F\u039C\u039F\u03A5"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         },
         {
           "id": "341",
@@ -44365,12 +44420,12 @@
           "name": "\u039A. \u03A6\u0399\u039B\u0399\u03A0\u03A0\u0391\u039A\u0397\u03A3"
         },
         {
-          "id": "3700",
-          "name": "\u039A. \u039C\u039F\u03A5\u039B\u0391\u03A3"
-        },
-        {
           "id": "3035",
           "name": "\u039A. \u0394\u0391\u039C\u0399\u03A1\u0397\u03A3"
+        },
+        {
+          "id": "3700",
+          "name": "\u039A. \u039C\u039F\u03A5\u039B\u0391\u03A3"
         },
         {
           "id": "345",
@@ -44389,28 +44444,28 @@
           "name": "\u039D. \u03A6\u0391\u039C\u0395\u039B\u0397\u03A3"
         },
         {
-          "id": "3253",
-          "name": "\u039D. \u0393\u0395\u03A9\u03A1\u0393\u0399\u039F\u03A5"
-        },
-        {
-          "id": "3633",
-          "name": "\u039D. \u039A\u0391\u039B\u039F\u039C\u039F\u0399\u03A1\u0397\u03A3"
-        },
-        {
-          "id": "3256",
-          "name": "\u039D. \u0392\u0399\u0393\u039B\u0391\u039A\u0397\u03A3"
-        },
-        {
-          "id": "1076",
-          "name": "\u039D. \u0393\u0395\u03A9\u03A1\u0393\u0391\u039A\u0399\u039F\u03A5"
+          "id": "3212",
+          "name": "\u039D. \u03A4\u0396\u039F\u03A5\u0392\u0391\u039D\u0391\u039A\u0397\u03A3"
         },
         {
           "id": "3032",
           "name": "\u039D. \u03A3\u03A4\u039F\u03A5\u0393\u0399\u0391\u039D\u039D\u0399\u0394\u0397\u03A3"
         },
         {
-          "id": "3212",
-          "name": "\u039D. \u03A4\u0396\u039F\u03A5\u0392\u0391\u039D\u0391\u039A\u0397\u03A3"
+          "id": "1076",
+          "name": "\u039D. \u0393\u0395\u03A9\u03A1\u0393\u0391\u039A\u0399\u039F\u03A5"
+        },
+        {
+          "id": "3256",
+          "name": "\u039D. \u0392\u0399\u0393\u039B\u0391\u039A\u0397\u03A3"
+        },
+        {
+          "id": "3633",
+          "name": "\u039D. \u039A\u0391\u039B\u039F\u039C\u039F\u0399\u03A1\u0397\u03A3"
+        },
+        {
+          "id": "3253",
+          "name": "\u039D. \u0393\u0395\u03A9\u03A1\u0393\u0399\u039F\u03A5"
         },
         {
           "id": "3862",
@@ -44451,10 +44506,6 @@
         {
           "id": "3136",
           "name": "\u03A3. \u039F\u0399\u039A\u039F\u039D\u039F\u039C\u039F\u03A5"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         },
         {
           "id": "3051",
@@ -44875,10 +44926,6 @@
           "name": "\u03A3. \u03A3\u0399\u03A6\u039D\u0391\u0399\u039F\u03A3"
         },
         {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
-        },
-        {
           "id": "341",
           "name": "\u03A6. \u03A4\u03A3\u039F\u03A5\u03A1\u0391"
         },
@@ -44947,12 +44994,12 @@
           "name": "\u0391. \u03A3\u03A4\u03A1\u0391\u03A4\u0391\u039A\u0397"
         },
         {
-          "id": "254",
-          "name": "\u0391. \u039D\u0399\u039A\u039F\u039B\u0391\u039F\u03A5"
-        },
-        {
           "id": "149",
           "name": "\u0391. \u0394\u0397\u039C\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A5"
+        },
+        {
+          "id": "254",
+          "name": "\u0391. \u039D\u0399\u039A\u039F\u039B\u0391\u039F\u03A5"
         },
         {
           "id": "118",
@@ -44963,12 +45010,12 @@
           "name": "\u0391. \u03A0\u0395\u03A4\u03A3\u0391"
         },
         {
-          "id": "4842",
-          "name": "\u0392. \u03A3\u039A\u0391\u039D\u0394\u0391\u039B\u0397"
-        },
-        {
           "id": "4825",
           "name": "\u0392. \u0396\u039F\u03A5\u039B\u0397"
+        },
+        {
+          "id": "4842",
+          "name": "\u0392. \u03A3\u039A\u0391\u039D\u0394\u0391\u039B\u0397"
         },
         {
           "id": "173",
@@ -44979,10 +45026,6 @@
           "name": "\u0393. \u039A\u0391\u03A1\u0391\u039A\u03A9\u03A3\u03A4\u0391\u03A3"
         },
         {
-          "id": "362",
-          "name": "\u0393. \u03A7\u03A1\u0397\u03A3\u03A4\u0399\u0394\u0397\u03A3"
-        },
-        {
           "id": "220",
           "name": "\u0393. \u039B\u039F\u03A5\u039A\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
         },
@@ -44991,12 +45034,16 @@
           "name": "\u0393. \u039A\u039F\u03A3\u039C\u039F\u0393\u039B\u039F\u03A5"
         },
         {
-          "id": "102",
-          "name": "\u0394. \u0391\u0398\u0391\u039D\u0391\u03A3\u0399\u0391\u0394\u0397\u03A3"
+          "id": "362",
+          "name": "\u0393. \u03A7\u03A1\u0397\u03A3\u03A4\u0399\u0394\u0397\u03A3"
         },
         {
           "id": "983",
           "name": "\u0394. \u039D\u0399\u039A\u039F\u039B\u0391\u03AA\u0394\u0397\u03A3"
+        },
+        {
+          "id": "102",
+          "name": "\u0394. \u0391\u0398\u0391\u039D\u0391\u03A3\u0399\u0391\u0394\u0397\u03A3"
         },
         {
           "id": "926",
@@ -45067,12 +45114,12 @@
           "name": "\u039C. \u0395\u03A3\u0399\u039C\u03A0\u0399\u0391\u039D"
         },
         {
-          "id": "987",
-          "name": "\u039D. \u0392\u0391\u03A3\u0399\u039B\u0391\u039A\u0397\u03A3"
-        },
-        {
           "id": "1076",
           "name": "\u039D. \u0393\u0395\u03A9\u03A1\u0393\u0391\u039A\u0399\u039F\u03A5"
+        },
+        {
+          "id": "987",
+          "name": "\u039D. \u0392\u0391\u03A3\u0399\u039B\u0391\u039A\u0397\u03A3"
         },
         {
           "id": "1006",
@@ -45129,10 +45176,6 @@
         {
           "id": "3060",
           "name": "\u03A3. \u0396\u0391\u0392\u0399\u03A4\u03A3\u0391\u039D\u039F\u03A3"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         },
         {
           "id": "972",
@@ -45241,10 +45284,6 @@
         {
           "id": "934",
           "name": "\u03A3. \u039B\u03A5\u03A1\u0391\u03A3"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         }
       ],
       "courses": []
@@ -45586,12 +45625,12 @@
           "name": "\u0395. \u039A\u039F\u03A4\u03A3\u0399\u039D\u0397\u03A3"
         },
         {
-          "id": "3",
-          "name": "\u0399. \u03A0\u0391\u03A5\u039B\u0399\u0394\u0397\u03A3"
-        },
-        {
           "id": "59",
           "name": "\u0399. \u0396\u03A9\u039D\u0399\u039F\u03A3"
+        },
+        {
+          "id": "3",
+          "name": "\u0399. \u03A0\u0391\u03A5\u039B\u0399\u0394\u0397\u03A3"
         },
         {
           "id": "3620",
@@ -45636,10 +45675,6 @@
         {
           "id": "194",
           "name": "\u03A4. \u039A\u039B\u0391\u03A5\u0394\u0399\u0391\u039D\u039F\u03A3-\u03A3\u0391\u039F\u03A5\u03A4\u03A3\u0397\u03A3"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         }
       ],
       "courses": [
@@ -46717,10 +46752,6 @@
         {
           "id": "944",
           "name": "\u0393. \u03A0\u0391\u03A0\u0391\u0394\u0391\u039A\u0397\u03A3"
-        },
-        {
-          "id": "1029",
-          "name": "\u0393. \u039A\u039F\u03A5\u03A1\u039C\u039F\u03A5\u039B\u0391\u039A\u0397\u03A3"
         },
         {
           "id": "1062",
@@ -49899,10 +49930,6 @@
         {
           "id": "3067",
           "name": "\u03A0. \u039A\u03A1\u0399\u03A0\u0399\u039D\u03A4\u0399\u03A1\u0397\u03A3"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         }
       ],
       "courses": [
@@ -55489,10 +55516,6 @@
           "name": "\u03A6. \u039C\u0395\u0396\u0395\u03A1\u03A4\u0396\u039F\u0393\u039B\u039F\u03A5"
         },
         {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
-        },
-        {
           "id": "3358",
           "name": "\u03A6. \u03A0\u039F\u03A5\u039B\u0399\u0391\u03A3\u0397\u03A3"
         },
@@ -57744,10 +57767,6 @@
           "name": "\u03A6. \u039C\u0395\u0396\u0395\u03A1\u03A4\u0396\u039F\u0393\u039B\u039F\u03A5"
         },
         {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
-        },
-        {
           "id": "3705",
           "name": "\u03A6. \u0396\u0395\u03A1\u0392\u039F\u03A3"
         },
@@ -59507,10 +59526,6 @@
           "name": "\u03A4. \u0393\u0399\u0391\u039D\u039D\u0391\u039A\u0391\u039A\u0397"
         },
         {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
-        },
-        {
           "id": "3358",
           "name": "\u03A6. \u03A0\u039F\u03A5\u039B\u0399\u0391\u03A3\u0397\u03A3"
         },
@@ -60054,10 +60069,6 @@
         {
           "id": "944",
           "name": "\u0393. \u03A0\u0391\u03A0\u0391\u0394\u0391\u039A\u0397\u03A3"
-        },
-        {
-          "id": "1029",
-          "name": "\u0393. \u039A\u039F\u03A5\u03A1\u039C\u039F\u03A5\u039B\u0391\u039A\u0397\u03A3"
         },
         {
           "id": "1062",
@@ -61200,10 +61211,6 @@
           "name": "\u03A6. \u039D\u03A4\u039F\u03A1\u0395\u0396\u0399"
         },
         {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
-        },
-        {
           "id": "5640",
           "name": "\u03A6. \u039A\u0391\u03A1\u0391\u039B\u0397\u03A3"
         },
@@ -61497,10 +61504,6 @@
         {
           "id": "944",
           "name": "\u0393. \u03A0\u0391\u03A0\u0391\u0394\u0391\u039A\u0397\u03A3"
-        },
-        {
-          "id": "1029",
-          "name": "\u0393. \u039A\u039F\u03A5\u03A1\u039C\u039F\u03A5\u039B\u0391\u039A\u0397\u03A3"
         },
         {
           "id": "1062",
@@ -62769,10 +62772,6 @@
           "name": "\u0393. \u03A0\u0391\u03A0\u0391\u0394\u0391\u039A\u0397\u03A3"
         },
         {
-          "id": "1029",
-          "name": "\u0393. \u039A\u039F\u03A5\u03A1\u039C\u039F\u03A5\u039B\u0391\u039A\u0397\u03A3"
-        },
-        {
           "id": "1062",
           "name": "\u0393. \u039D\u0399\u039A\u039F\u039B\u0391\u039A\u039F\u03A0\u039F\u03A5\u039B\u039F\u03A3"
         },
@@ -63518,10 +63517,6 @@
         {
           "id": "944",
           "name": "\u0393. \u03A0\u0391\u03A0\u0391\u0394\u0391\u039A\u0397\u03A3"
-        },
-        {
-          "id": "1029",
-          "name": "\u0393. \u039A\u039F\u03A5\u03A1\u039C\u039F\u03A5\u039B\u0391\u039A\u0397\u03A3"
         },
         {
           "id": "1062",
@@ -64286,10 +64281,6 @@
         {
           "id": "2885",
           "name": "\u03A4. \u0393\u039A\u039F\u03A5\u039D\u03A4\u0397\u03A3"
-        },
-        {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
         },
         {
           "id": "5640",
@@ -67412,10 +67403,6 @@
           "name": "\u03A6. \u039D\u03A4\u039F\u03A1\u0395\u0396\u0399"
         },
         {
-          "id": "61",
-          "name": "\u03A6. \u03A0\u0391\u03A1\u03A4\u03A3\u0391\u039B\u0397\u03A3"
-        },
-        {
           "id": "3358",
           "name": "\u03A6. \u03A0\u039F\u03A5\u039B\u0399\u0391\u03A3\u0397\u03A3"
         },
@@ -67604,6 +67591,40 @@
       "custom_field_16": null,
       "custom_field_17": null,
       "custom_field_18": null
+    },
+    {
+      "id": "2011",
+      "name": "6E- LERAP Table Top Excercise",
+      "code": "AIR-6E/TTE",
+      "category_id": "29",
+      "description": "\u0397 \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7 \u03C0\u03B1\u03C1\u03AD\u03C7\u03B5\u03C4\u03B1\u03B9 \u03B1\u03C0\u03CC \u03C4\u03B7\u03BD \u03B1\u03B5\u03C1\u03BF\u03C0\u03BF\u03C1\u03B9\u03BA\u03AE \u03B5\u03C4\u03B1\u03B9\u03C1\u03B5\u03AF\u03B1.\u003Cbr\u003ETraining provided by the airline.",
+      "price": "\u0026euro;0.00",
+      "status": "active",
+      "creation_date": "22/12/2026, 11:06:30",
+      "last_update_on": "22/12/2026, 11:07:46",
+      "creator_id": "460",
+      "hide_from_catalog": "1",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1721030280_1720967419_GROUPE.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1721030281_1720967419_GROUPE.png",
+      "certification": "EXTERNAL CERTIFICATE",
+      "certification_duration": "Forever",
+      "custom_field_2": "General",
+      "custom_field_4": "2",
+      "custom_field_5": "Indigo Airlines",
+      "custom_field_6": "",
+      "custom_field_7": "",
+      "custom_field_9": "",
+      "custom_field_10": "ILT",
+      "custom_field_11": "Main",
+      "custom_field_16": "",
+      "custom_field_17": "",
+      "custom_field_18": ""
     },
     {
       "id": "580",
@@ -69034,40 +69055,6 @@
       "custom_field_18": "GHT-ACHL (EN) (Q)"
     },
     {
-      "id": "703",
-      "name": "Aircraft Marshalling and Engine Start Up - Initial",
-      "code": "GHT-MARS (GR) (I)",
-      "category_id": "28",
-      "description": "\u003Cbr\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u039A\u03B1\u03BB\u03CE\u03C2 \u03CC\u03C1\u03B9\u03C3\u03B5\u03C2 \u03C3\u03C4\u03B7\u03BD \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;color:rgb(0,0,0);\u0022\u003EAircraft Marshalling and Engine Start Up - Initial\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003E\u0397 \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7 \u03B1\u03C5\u03C4\u03AE \u03B4\u03B9\u03B5\u03BE\u03AC\u03B3\u03B5\u03C4\u03B1\u03B9 \u03B5\u03AF\u03C4\u03B5 \u03C3\u03B5 \u03B1\u03AF\u03B8\u03BF\u03C5\u03C3\u03B1 \u03B5\u03AF\u03C4\u03B5 \u03B4\u03B9\u03B1\u03B4\u03B9\u03BA\u03C4\u03C5\u03B1\u03BA\u03AC. \u03A3\u03C4\u03BF \u03B5\u03C0\u03CC\u03BC\u03B5\u03BD\u03BF \u03B2\u03AE\u03BC\u03B1, \u03B8\u03B1 \u03BA\u03BB\u03B7\u03B8\u03B5\u03AF\u03C4\u03B5 \u03BD\u03B1 \u03B5\u03C0\u03B9\u03BB\u03AD\u03BE\u03B5\u03C4\u03B5 \u03C4\u03BF \u03C0\u03CC\u03C4\u03B5 \u03B8\u03B1 \u03C0\u03B1\u03C1\u03B1\u03BA\u03BF\u03BB\u03BF\u03C5\u03B8\u03AE\u03C3\u03B5\u03C4\u03B5 \u03C4\u03B7\u03BD \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7.\u0026nbsp;\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u03A0\u03A1\u039F\u03A3\u039F\u03A7\u0397!\u003C/span\u003E \u0391\u03C5\u03C4\u03CC \u03C4\u03BF \u03B2\u03AE\u03BC\u03B1, \u03BA\u03B1\u03C4\u03AC \u03BA\u03B1\u03BD\u03CC\u03BD\u03B1, \u03BF\u03BB\u03BF\u03BA\u03BB\u03B7\u03C1\u03CE\u03BD\u03B5\u03C4\u03B1\u03B9 \u03B1\u03C0\u03CC \u03C4\u03BF\u03BD/\u03C4\u03B7\u03BD \u03C0\u03C1\u03BF\u03CA\u03C3\u03C4\u03AC\u03BC\u03B5\u03BD\u03BF \u0026nbsp;\u03C3\u03B1\u03C2 \u03BA\u03B1\u03B9 \u03B8\u03B1 \u03BB\u03AC\u03B2\u03B5\u03C4\u03B5 \u03BE\u03B5\u03C7\u03C9\u03C1\u03B9\u03C3\u03C4\u03CC email \u03B3\u03B9\u03B1 \u03C4\u03BF \u03C0\u03CC\u03C4\u03B5 \u03BA\u03B1\u03B9 \u03C0\u03BF\u03C5 \u03B8\u03B1 \u03B4\u03B9\u03B5\u03BE\u03B1\u03C7\u03B8\u03B5\u03AF \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003E\u0395\u03AC\u03BD \u03B5\u03AF\u03C3\u03C4\u03B5 \u03BD\u03AD\u03BF\u03B9 \u03C3\u03C4\u03B7 Goldair Handling, \u03C4\u03BF \u03A4\u03BC\u03AE\u03BC\u03B1 \u0395\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7\u03C2 \u03B8\u03B1 \u03C6\u03C1\u03BF\u03BD\u03C4\u03AF\u03C3\u03B5\u03B9 \u03B3\u03B9\u03B1 \u03C4\u03B7\u03BD \u03B5\u03B3\u03B3\u03C1\u03B1\u03C6\u03AE \u03C3\u03B1\u03C2 \u03C3\u03C4\u03B7\u03BD \u03BA\u03B1\u03C4\u03AC\u03BB\u03BB\u03B7\u03BB\u03B7 \u03C3\u03C5\u03BD\u03B5\u03B4\u03C1\u03AF\u03B1 \u03BA\u03B1\u03B9 \u03B8\u03B1 \u03B5\u03BD\u03B7\u03BC\u03B5\u03C1\u03C9\u03B8\u03B5\u03AF\u03C4\u03B5 \u03B1\u03BD\u03AC\u03BB\u03BF\u03B3\u03B1.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003E\u0393\u03B9\u03B1 \u03BF\u03C0\u03BF\u03B9\u03B1\u03B4\u03AE\u03C0\u03BF\u03C4\u03B5 \u03B2\u03BF\u03AE\u03B8\u03B5\u03B9\u03B1 \u03AE \u03B1\u03C0\u03BF\u03C1\u03AF\u03B1 \u03B5\u03C0\u03B9\u03BA\u03BF\u03B9\u03BD\u03C9\u03BD\u03AE\u03C3\u03C4\u03B5 \u03BC\u03B1\u03B6\u03AF \u03BC\u03B1\u03C2:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u03A4\u03B7\u03BB\u03AD\u03C6\u03C9\u03BD\u03BF:\u003C/span\u003E\u0026nbsp; 30 210 35 37182 (\u0394\u03B5\u03C5\u03C4\u03AD\u03C1\u03B1-\u03A0\u03B1\u03C1\u03B1\u03C3\u03BA\u03B5\u03C5\u03AE 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E\u0026nbsp;\u003Ca\u003EDL-Training-Greece@goldair-handling.com\u003C/a\u003E\u003C/li\u003E\u003C/ul\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cbr\u003E\u003C/p\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003EWelcome to the course\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;color:rgb(0,0,0);\u0022\u003EAircraft Marshalling and Engine Start Up - Initial\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003EThis is an instructor-led course conducted in either a live or virtual classroom setting. In the next step, you will be prompted to select the session you wish to attend.\u0026nbsp;\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EATTENTION!\u003C/span\u003E\u0026nbsp;This step is typically completed by your supervisor, and you will receive a separate email regarding when and where the training will take place.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003EIf you are new to Goldair Handling, the Training Department will arrange your enrollment in the appropriate session and you will be notified accordingly.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003EFor any assistance or questions please contact us:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EPhone:\u003C/span\u003E\u0026nbsp;30 210 35 37182 (availability Monday-Friday 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E\u0026nbsp;\u003Ca\u003EDL-Training-Greece@goldair-handling.com\u003C/a\u003E\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E\u003C/div\u003E\u003Cbr\u003E",
-      "price": "\u0026euro;0.00",
-      "status": "active",
-      "creation_date": "21/07/2024, 09:24:00",
-      "last_update_on": "27/09/2026, 08:33:23",
-      "creator_id": "1",
-      "hide_from_catalog": "1",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1717484696_exe.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1717484697_exe.png",
-      "certification": "GR Certificate for Initial and Requalification",
-      "certification_duration": "Forever",
-      "custom_field_2": "Compliance",
-      "custom_field_4": "3",
-      "custom_field_5": "Goldair Handling",
-      "custom_field_6": "Training program complies with the requirement of IATA AHM 1110 Module: RMP04, RMP05",
-      "custom_field_7": "Refresher Training must be provided within 24 months",
-      "custom_field_9": "80%",
-      "custom_field_10": "ILT",
-      "custom_field_11": "Initial",
-      "custom_field_16": "",
-      "custom_field_17": "GHT-MARS (GR) (R)",
-      "custom_field_18": "GHT-MARS (GR) (Q)"
-    },
-    {
       "id": "1236",
       "name": "Aircraft Marshalling and Engine Start Up - Initial",
       "code": "GHT-MARS (I) (EN)",
@@ -69100,6 +69087,40 @@
       "custom_field_16": "",
       "custom_field_17": "GHT-MARS (R) (EN)",
       "custom_field_18": "GHT-MARS (Q) (EN)"
+    },
+    {
+      "id": "703",
+      "name": "Aircraft Marshalling and Engine Start Up - Initial",
+      "code": "GHT-MARS (GR) (I)",
+      "category_id": "28",
+      "description": "\u003Cbr\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u039A\u03B1\u03BB\u03CE\u03C2 \u03CC\u03C1\u03B9\u03C3\u03B5\u03C2 \u03C3\u03C4\u03B7\u03BD \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;color:rgb(0,0,0);\u0022\u003EAircraft Marshalling and Engine Start Up - Initial\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003E\u0397 \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7 \u03B1\u03C5\u03C4\u03AE \u03B4\u03B9\u03B5\u03BE\u03AC\u03B3\u03B5\u03C4\u03B1\u03B9 \u03B5\u03AF\u03C4\u03B5 \u03C3\u03B5 \u03B1\u03AF\u03B8\u03BF\u03C5\u03C3\u03B1 \u03B5\u03AF\u03C4\u03B5 \u03B4\u03B9\u03B1\u03B4\u03B9\u03BA\u03C4\u03C5\u03B1\u03BA\u03AC. \u03A3\u03C4\u03BF \u03B5\u03C0\u03CC\u03BC\u03B5\u03BD\u03BF \u03B2\u03AE\u03BC\u03B1, \u03B8\u03B1 \u03BA\u03BB\u03B7\u03B8\u03B5\u03AF\u03C4\u03B5 \u03BD\u03B1 \u03B5\u03C0\u03B9\u03BB\u03AD\u03BE\u03B5\u03C4\u03B5 \u03C4\u03BF \u03C0\u03CC\u03C4\u03B5 \u03B8\u03B1 \u03C0\u03B1\u03C1\u03B1\u03BA\u03BF\u03BB\u03BF\u03C5\u03B8\u03AE\u03C3\u03B5\u03C4\u03B5 \u03C4\u03B7\u03BD \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7.\u0026nbsp;\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u03A0\u03A1\u039F\u03A3\u039F\u03A7\u0397!\u003C/span\u003E \u0391\u03C5\u03C4\u03CC \u03C4\u03BF \u03B2\u03AE\u03BC\u03B1, \u03BA\u03B1\u03C4\u03AC \u03BA\u03B1\u03BD\u03CC\u03BD\u03B1, \u03BF\u03BB\u03BF\u03BA\u03BB\u03B7\u03C1\u03CE\u03BD\u03B5\u03C4\u03B1\u03B9 \u03B1\u03C0\u03CC \u03C4\u03BF\u03BD/\u03C4\u03B7\u03BD \u03C0\u03C1\u03BF\u03CA\u03C3\u03C4\u03AC\u03BC\u03B5\u03BD\u03BF \u0026nbsp;\u03C3\u03B1\u03C2 \u03BA\u03B1\u03B9 \u03B8\u03B1 \u03BB\u03AC\u03B2\u03B5\u03C4\u03B5 \u03BE\u03B5\u03C7\u03C9\u03C1\u03B9\u03C3\u03C4\u03CC email \u03B3\u03B9\u03B1 \u03C4\u03BF \u03C0\u03CC\u03C4\u03B5 \u03BA\u03B1\u03B9 \u03C0\u03BF\u03C5 \u03B8\u03B1 \u03B4\u03B9\u03B5\u03BE\u03B1\u03C7\u03B8\u03B5\u03AF \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003E\u0395\u03AC\u03BD \u03B5\u03AF\u03C3\u03C4\u03B5 \u03BD\u03AD\u03BF\u03B9 \u03C3\u03C4\u03B7 Goldair Handling, \u03C4\u03BF \u03A4\u03BC\u03AE\u03BC\u03B1 \u0395\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7\u03C2 \u03B8\u03B1 \u03C6\u03C1\u03BF\u03BD\u03C4\u03AF\u03C3\u03B5\u03B9 \u03B3\u03B9\u03B1 \u03C4\u03B7\u03BD \u03B5\u03B3\u03B3\u03C1\u03B1\u03C6\u03AE \u03C3\u03B1\u03C2 \u03C3\u03C4\u03B7\u03BD \u03BA\u03B1\u03C4\u03AC\u03BB\u03BB\u03B7\u03BB\u03B7 \u03C3\u03C5\u03BD\u03B5\u03B4\u03C1\u03AF\u03B1 \u03BA\u03B1\u03B9 \u03B8\u03B1 \u03B5\u03BD\u03B7\u03BC\u03B5\u03C1\u03C9\u03B8\u03B5\u03AF\u03C4\u03B5 \u03B1\u03BD\u03AC\u03BB\u03BF\u03B3\u03B1.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003E\u0393\u03B9\u03B1 \u03BF\u03C0\u03BF\u03B9\u03B1\u03B4\u03AE\u03C0\u03BF\u03C4\u03B5 \u03B2\u03BF\u03AE\u03B8\u03B5\u03B9\u03B1 \u03AE \u03B1\u03C0\u03BF\u03C1\u03AF\u03B1 \u03B5\u03C0\u03B9\u03BA\u03BF\u03B9\u03BD\u03C9\u03BD\u03AE\u03C3\u03C4\u03B5 \u03BC\u03B1\u03B6\u03AF \u03BC\u03B1\u03C2:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u03A4\u03B7\u03BB\u03AD\u03C6\u03C9\u03BD\u03BF:\u003C/span\u003E\u0026nbsp; 30 210 35 37182 (\u0394\u03B5\u03C5\u03C4\u03AD\u03C1\u03B1-\u03A0\u03B1\u03C1\u03B1\u03C3\u03BA\u03B5\u03C5\u03AE 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E\u0026nbsp;\u003Ca\u003EDL-Training-Greece@goldair-handling.com\u003C/a\u003E\u003C/li\u003E\u003C/ul\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cbr\u003E\u003C/p\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003EWelcome to the course\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;color:rgb(0,0,0);\u0022\u003EAircraft Marshalling and Engine Start Up - Initial\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003EThis is an instructor-led course conducted in either a live or virtual classroom setting. In the next step, you will be prompted to select the session you wish to attend.\u0026nbsp;\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EATTENTION!\u003C/span\u003E\u0026nbsp;This step is typically completed by your supervisor, and you will receive a separate email regarding when and where the training will take place.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003EIf you are new to Goldair Handling, the Training Department will arrange your enrollment in the appropriate session and you will be notified accordingly.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003EFor any assistance or questions please contact us:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EPhone:\u003C/span\u003E\u0026nbsp;30 210 35 37182 (availability Monday-Friday 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E\u0026nbsp;\u003Ca\u003EDL-Training-Greece@goldair-handling.com\u003C/a\u003E\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E\u003C/div\u003E\u003Cbr\u003E",
+      "price": "\u0026euro;0.00",
+      "status": "active",
+      "creation_date": "21/07/2024, 09:24:00",
+      "last_update_on": "27/09/2026, 08:33:23",
+      "creator_id": "1",
+      "hide_from_catalog": "1",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1717484696_exe.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1717484697_exe.png",
+      "certification": "GR Certificate for Initial and Requalification",
+      "certification_duration": "Forever",
+      "custom_field_2": "Compliance",
+      "custom_field_4": "3",
+      "custom_field_5": "Goldair Handling",
+      "custom_field_6": "Training program complies with the requirement of IATA AHM 1110 Module: RMP04, RMP05",
+      "custom_field_7": "Refresher Training must be provided within 24 months",
+      "custom_field_9": "80%",
+      "custom_field_10": "ILT",
+      "custom_field_11": "Initial",
+      "custom_field_16": "",
+      "custom_field_17": "GHT-MARS (GR) (R)",
+      "custom_field_18": "GHT-MARS (GR) (Q)"
     },
     {
       "id": "941",
@@ -69272,40 +69293,6 @@
       "custom_field_18": ""
     },
     {
-      "id": "1811",
-      "name": "Aircraft Pushback and Towing",
-      "code": "GHT-PUSH (GR)-EN",
-      "category_id": "28",
-      "description": "\u003Cdiv style=\u0022color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003EWelcome to e-learning\u003C/div\u003E\u003Cdiv style=\u0022color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Ch2 style=\u0022text-align:center;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;color:rgb(0,0,0);\u0022\u003EAircraft Pushback and Towing\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022margin:0px;text-align:justify;\u0022\u003EFor any assistance or questions during the training, please contact us:\u003C/p\u003E\u003Cul\u003E\u003Cli style=\u0022text-align:justify;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;\u0022\u003EPhone:\u003C/span\u003E\u0026nbsp;30 210 35 37182 (Monday-Friday 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022text-align:justify;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E\u0026nbsp;\u003Ca\u003EDL-Training-Greece@goldair-handling.com\u003C/a\u003E\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E",
-      "price": "\u0026euro;0.00",
-      "status": "inactive",
-      "creation_date": "15/07/2026, 14:13:08",
-      "last_update_on": "15/07/2026, 14:13:31",
-      "creator_id": "250",
-      "hide_from_catalog": "1",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1716901730_trepel-airport-equipment-aircraft-tractor-004.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1716901731_trepel-airport-equipment-aircraft-tractor-004.png",
-      "certification": "GR Main Certificate",
-      "certification_duration": "2 years",
-      "custom_field_2": null,
-      "custom_field_4": null,
-      "custom_field_5": null,
-      "custom_field_6": null,
-      "custom_field_7": null,
-      "custom_field_9": null,
-      "custom_field_10": null,
-      "custom_field_11": null,
-      "custom_field_16": null,
-      "custom_field_17": null,
-      "custom_field_18": null
-    },
-    {
       "id": "569",
       "name": "Aircraft Pushback and Towing",
       "code": "GHT-PUSH (GR)",
@@ -69338,6 +69325,40 @@
       "custom_field_16": "",
       "custom_field_17": "",
       "custom_field_18": ""
+    },
+    {
+      "id": "1811",
+      "name": "Aircraft Pushback and Towing",
+      "code": "GHT-PUSH (GR)-EN",
+      "category_id": "28",
+      "description": "\u003Cdiv style=\u0022color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003EWelcome to e-learning\u003C/div\u003E\u003Cdiv style=\u0022color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Ch2 style=\u0022text-align:center;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;color:rgb(0,0,0);\u0022\u003EAircraft Pushback and Towing\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022margin:0px;text-align:justify;\u0022\u003EFor any assistance or questions during the training, please contact us:\u003C/p\u003E\u003Cul\u003E\u003Cli style=\u0022text-align:justify;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;\u0022\u003EPhone:\u003C/span\u003E\u0026nbsp;30 210 35 37182 (Monday-Friday 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022text-align:justify;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E\u0026nbsp;\u003Ca\u003EDL-Training-Greece@goldair-handling.com\u003C/a\u003E\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "15/07/2026, 14:13:08",
+      "last_update_on": "15/07/2026, 14:13:31",
+      "creator_id": "250",
+      "hide_from_catalog": "1",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1716901730_trepel-airport-equipment-aircraft-tractor-004.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1716901731_trepel-airport-equipment-aircraft-tractor-004.png",
+      "certification": "GR Main Certificate",
+      "certification_duration": "2 years",
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
     },
     {
       "id": "554",
@@ -72374,7 +72395,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:38:37",
-      "last_update_on": "21/12/2026, 12:27:50",
+      "last_update_on": "22/12/2026, 13:35:42",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -72408,7 +72429,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:41:28",
-      "last_update_on": "21/12/2026, 12:28:01",
+      "last_update_on": "22/12/2026, 13:29:19",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "30",
@@ -72442,7 +72463,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:33:17",
-      "last_update_on": "21/12/2026, 12:18:22",
+      "last_update_on": "22/12/2026, 13:37:08",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -72465,40 +72486,6 @@
       "custom_field_11": "Initial",
       "custom_field_16": "",
       "custom_field_17": "BG/GHB-DGR5 (R)",
-      "custom_field_18": "BG/GHB-DGR5 (Q)"
-    },
-    {
-      "id": "1303",
-      "name": "BG/DGR for Passenger Handling Personnel - Initial {RQ}",
-      "code": "BG/GHB-DGR5 (Q)",
-      "category_id": "7",
-      "description": "\u003Cp\u003E\u003Cbr\u003E\u003C/p\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Cbr\u003E\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Chr\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u0414\u043E\u0431\u0440\u0435 \u0434\u043E\u0448\u043B\u0438 \u0432 \u043A\u0443\u0440\u0441\u0430\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;color:rgb(0,0,0);\u0022\u003E\u041E\u043F\u0430\u0441\u043D\u0438 \u0442\u043E\u0432\u0430\u0440\u0438 \u0437\u0430 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u043B \u043E\u0431\u0441\u043B\u0443\u0436\u0432\u0430\u0449 \u043F\u044A\u0442\u043D\u0438\u0446\u0438\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u0422\u043E\u0432\u0430 \u0435 \u043A\u0443\u0440\u0441, \u0432\u043E\u0434\u0435\u043D \u043E\u0442 \u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440, \u043F\u0440\u043E\u0432\u0435\u0436\u0434\u0430\u043D \u0432 \u043F\u0440\u0438\u0441\u044A\u0441\u0442\u0432\u0435\u043D\u0430 \u0438\u043B\u0438 \u0432\u0438\u0440\u0442\u0443\u0430\u043B\u043D\u0430 \u043A\u043B\u0430\u0441\u043D\u0430 \u0441\u0442\u0430\u044F. \u0412 \u0441\u043B\u0435\u0434\u0432\u0430\u0449\u0430\u0442\u0430 \u0441\u0442\u044A\u043F\u043A\u0430 \u0449\u0435 \u0431\u044A\u0434\u0435\u0442\u0435 \u043F\u043E\u0434\u043A\u0430\u043D\u0435\u043D\u0438 \u0434\u0430 \u0438\u0437\u0431\u0435\u0440\u0435\u0442\u0435 \u0441\u0435\u0441\u0438\u044F\u0442\u0430, \u043A\u043E\u044F\u0442\u043E \u0436\u0435\u043B\u0430\u0435\u0442\u0435 \u0434\u0430 \u043F\u043E\u0441\u0435\u0442\u0438\u0442\u0435. \u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u0412\u041D\u0418\u041C\u0410\u041D\u0418\u0415!\u003C/span\u003E \u0422\u0430\u0437\u0438 \u0441\u0442\u044A\u043F\u043A\u0430 \u043E\u0431\u0438\u043A\u043D\u043E\u0432\u0435\u043D\u043E \u0441\u0435 \u0438\u0437\u0432\u044A\u0440\u0448\u0432\u0430 \u043E\u0442 \u0432\u0430\u0448\u0438\u044F \u0440\u044A\u043A\u043E\u0432\u043E\u0434\u0438\u0442\u0435\u043B \u0438 \u0449\u0435 \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u0435 \u043E\u0442\u0434\u0435\u043B\u0435\u043D \u0438\u043C\u0435\u0439\u043B \u043E\u0442\u043D\u043E\u0441\u043D\u043E \u043A\u043E\u0433\u0430 \u0438 \u043A\u044A\u0434\u0435 \u0449\u0435 \u0441\u0435 \u043F\u0440\u043E\u0432\u0435\u0434\u0435 \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u0435\u0442\u043E.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003E\u0410\u043A\u043E \u0441\u0442\u0435 \u043D\u043E\u0432 \u0432 Goldair Handling, \u041E\u0442\u0434\u0435\u043B\u044A\u0442 \u0437\u0430 \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u0435 \u0449\u0435 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0438\u0440\u0430 \u0437\u0430\u043F\u0438\u0441\u0432\u0430\u043D\u0435\u0442\u043E \u0432\u0438 \u0432 \u043F\u043E\u0434\u0445\u043E\u0434\u044F\u0449\u0430\u0442\u0430 \u0441\u0435\u0441\u0438\u044F \u0438 \u0449\u0435 \u0431\u044A\u0434\u0435\u0442\u0435 \u0443\u0432\u0435\u0434\u043E\u043C\u0435\u043D\u0438 \u0441\u044A\u043E\u0442\u0432\u0435\u0442\u043D\u043E.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003E\u0417\u0430 \u0432\u0441\u044F\u043A\u0430\u043A\u0432\u0430 \u043F\u043E\u043C\u043E\u0449 \u0438\u043B\u0438 \u0432\u044A\u043F\u0440\u043E\u0441\u0438, \u043C\u043E\u043B\u044F, \u0441\u0432\u044A\u0440\u0436\u0435\u0442\u0435 \u0441\u0435 \u0441 \u043D\u0430\u0441:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u0422\u0435\u043B\u0435\u0444\u043E\u043D:\u003C/span\u003E \u002B359 885 056 683 (\u041F\u043E\u043D\u0435\u0434\u0435\u043B\u043D\u0438\u043A-\u041F\u0435\u0442\u044A\u043A 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u0418\u043C\u0435\u0439\u043B:\u003C/span\u003E training.bg@goldair-handling.bg\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E\u003Cp\u003E\u003Cbr\u003E\u003C/p\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003EWelcome to the course\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003EDGR for Passenger Handling Personnel\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003EThis is an instructor-led course conducted in either a live or virtual classroom setting. In the next step, you will be prompted to select the session you wish to attend.\u0026nbsp;\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EATTENTION!\u003C/span\u003E\u0026nbsp;This step is typically completed by your supervisor, and you will receive a separate email regarding when and where the training will take place.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003EIf you are new to Goldair Handling, the Training Department will arrange your enrollment in the appropriate session and you will be notified accordingly.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003EFor any assistance or questions please contact us:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EPhone:\u003C/span\u003E \u002B359 885 056 683 (availability Monday-Friday 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E training.bg@goldair-handling.bg\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E\u003C/div\u003E",
-      "price": "\u0026euro;0.00",
-      "status": "active",
-      "creation_date": "26/11/2025, 12:43:02",
-      "last_update_on": "19/12/2026, 09:55:31",
-      "creator_id": "4538",
-      "hide_from_catalog": "1",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1797605495_DGR_5.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1797605497_DGR_5.png",
-      "certification": "BG Certificate for Initial and Requalification only",
-      "certification_duration": "Forever",
-      "custom_field_2": "Compliance",
-      "custom_field_4": "6",
-      "custom_field_5": "Goldair Handling",
-      "custom_field_6": "Training program complies with the requirements of IATA Dangerous Goods Training Guidance (function 7.5)",
-      "custom_field_7": "Refresher Training must be provided within 24 months",
-      "custom_field_9": "80%",
-      "custom_field_10": "e-Learning",
-      "custom_field_11": "Requalification",
-      "custom_field_16": "BG/GHB-DGR5 (I)",
-      "custom_field_17": "BG/GHB-DGR5 (R)",
       "custom_field_18": ""
     },
     {
@@ -72510,7 +72497,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:35:35",
-      "last_update_on": "19/12/2026, 09:55:51",
+      "last_update_on": "22/12/2026, 13:38:02",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "30",
@@ -72533,7 +72520,7 @@
       "custom_field_11": "Recurrent/Refresher",
       "custom_field_16": "BG/GHB-DGR5 (I)",
       "custom_field_17": "",
-      "custom_field_18": "BG/GHB-DGR5 (Q)"
+      "custom_field_18": ""
     },
     {
       "id": "902",
@@ -72544,7 +72531,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:11:23",
-      "last_update_on": "18/12/2026, 17:01:47",
+      "last_update_on": "22/12/2026, 13:41:44",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -72567,40 +72554,6 @@
       "custom_field_11": "Initial",
       "custom_field_16": "",
       "custom_field_17": "BG/GHB-DGR4 (R)",
-      "custom_field_18": "BG/GHB-DGR4 (Q)"
-    },
-    {
-      "id": "1307",
-      "name": "BG/DGR for Ramp and Warehouse Personnel - Initial {RQ}",
-      "code": "BG/GHB-DGR4 (Q)",
-      "category_id": "28",
-      "description": "\u003Cp\u003E\u003Cbr\u003E\u003C/p\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cbr\u003E\u003C/p\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u0414\u043E\u0431\u0440\u0435 \u0434\u043E\u0448\u043B\u0438 \u0432 \u043A\u0443\u0440\u0441\u0430\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;color:rgb(0,0,0);\u0022\u003E\u041E\u043F\u0430\u0441\u043D\u0438 \u0442\u043E\u0432\u0430\u0440\u0438 \u0437\u0430 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u043B \u043D\u0430 \u0440\u0430\u043C\u043F\u0430\u0442\u0430 \u0438 \u0441\u043A\u043B\u0430\u0434\u0430\u003C/span\u003E\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u0422\u043E\u0432\u0430 \u0435 \u043A\u0443\u0440\u0441, \u0432\u043E\u0434\u0435\u043D \u043E\u0442 \u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440, \u043F\u0440\u043E\u0432\u0435\u0436\u0434\u0430\u043D \u0432 \u043F\u0440\u0438\u0441\u044A\u0441\u0442\u0432\u0435\u043D\u0430 \u0438\u043B\u0438 \u0432\u0438\u0440\u0442\u0443\u0430\u043B\u043D\u0430 \u043A\u043B\u0430\u0441\u043D\u0430 \u0441\u0442\u0430\u044F. \u0412 \u0441\u043B\u0435\u0434\u0432\u0430\u0449\u0430\u0442\u0430 \u0441\u0442\u044A\u043F\u043A\u0430 \u0449\u0435 \u0431\u044A\u0434\u0435\u0442\u0435 \u043F\u043E\u0434\u043A\u0430\u043D\u0435\u043D\u0438 \u0434\u0430 \u0438\u0437\u0431\u0435\u0440\u0435\u0442\u0435 \u0441\u0435\u0441\u0438\u044F\u0442\u0430, \u043A\u043E\u044F\u0442\u043E \u0436\u0435\u043B\u0430\u0435\u0442\u0435 \u0434\u0430 \u043F\u043E\u0441\u0435\u0442\u0438\u0442\u0435. \u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u0412\u041D\u0418\u041C\u0410\u041D\u0418\u0415!\u003C/span\u003E \u0422\u0430\u0437\u0438 \u0441\u0442\u044A\u043F\u043A\u0430 \u043E\u0431\u0438\u043A\u043D\u043E\u0432\u0435\u043D\u043E \u0441\u0435 \u0438\u0437\u0432\u044A\u0440\u0448\u0432\u0430 \u043E\u0442 \u0432\u0430\u0448\u0438\u044F \u0440\u044A\u043A\u043E\u0432\u043E\u0434\u0438\u0442\u0435\u043B \u0438 \u0449\u0435 \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u0435 \u043E\u0442\u0434\u0435\u043B\u0435\u043D \u0438\u043C\u0435\u0439\u043B \u043E\u0442\u043D\u043E\u0441\u043D\u043E \u043A\u043E\u0433\u0430 \u0438 \u043A\u044A\u0434\u0435 \u0449\u0435 \u0441\u0435 \u043F\u0440\u043E\u0432\u0435\u0434\u0435 \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u0435\u0442\u043E.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003E\u0410\u043A\u043E \u0441\u0442\u0435 \u043D\u043E\u0432 \u0432 Goldair Handling, \u041E\u0442\u0434\u0435\u043B\u044A\u0442 \u0437\u0430 \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u0435 \u0449\u0435 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0438\u0440\u0430 \u0437\u0430\u043F\u0438\u0441\u0432\u0430\u043D\u0435\u0442\u043E \u0432\u0438 \u0432 \u043F\u043E\u0434\u0445\u043E\u0434\u044F\u0449\u0430\u0442\u0430 \u0441\u0435\u0441\u0438\u044F \u0438 \u0449\u0435 \u0431\u044A\u0434\u0435\u0442\u0435 \u0443\u0432\u0435\u0434\u043E\u043C\u0435\u043D\u0438 \u0441\u044A\u043E\u0442\u0432\u0435\u0442\u043D\u043E.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003E\u0417\u0430 \u0432\u0441\u044F\u043A\u0430\u043A\u0432\u0430 \u043F\u043E\u043C\u043E\u0449 \u0438\u043B\u0438 \u0432\u044A\u043F\u0440\u043E\u0441\u0438, \u043C\u043E\u043B\u044F, \u0441\u0432\u044A\u0440\u0436\u0435\u0442\u0435 \u0441\u0435 \u0441 \u043D\u0430\u0441:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u0422\u0435\u043B\u0435\u0444\u043E\u043D:\u003C/span\u003E \u002B359 885 056 683 (\u041F\u043E\u043D\u0435\u0434\u0435\u043B\u043D\u0438\u043A-\u041F\u0435\u0442\u044A\u043A 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003E\u0418\u043C\u0435\u0439\u043B:\u003C/span\u003E training.bg@goldair-handling.bg\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;color:rgb(35,35,35);font-family:Mulish, Arial, sans-serif;font-size:16px;font-style:normal;font-weight:400;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:center;\u0022\u003E\u003Chr\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003EWelcome to the course\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Ch2 style=\u0022box-sizing:border-box;text-align:center;\u0022\u003EDGR for Ramp and Warehouse Personnel\u003C/h2\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003EThis is an instructor-led course conducted in either a live or virtual classroom setting. In the next step, you will be prompted to select the session you wish to attend. \u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EATTENTION!\u003C/span\u003E This step is typically completed by your supervisor, and you will receive a separate email regarding when and where the training will take place.\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;color:rgb(255,0,0);\u0022\u003EIf you are new to Goldair Handling, the Training Department will arrange your enrollment in the appropriate session and you will be notified accordingly.\u003C/span\u003E\u003C/p\u003E\u003Chr style=\u0022box-sizing:border-box;height:0px;color:inherit;clear:both;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:justify;\u0022\u003EFor any assistance or questions please contact us:\u003C/p\u003E\u003Cul style=\u0022box-sizing:border-box;\u0022\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EPhone:\u003C/span\u003E \u002B359 885 056 683 \u0026nbsp;(availability Monday-Friday 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022box-sizing:border-box;text-align:justify;\u0022\u003E\u003Cspan style=\u0022box-sizing:border-box;font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E training.bg@goldair-handling.bg\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E\u003C/div\u003E\u003Cdiv style=\u0022box-sizing:border-box;text-align:center;\u0022\u003E\u003Cp style=\u0022box-sizing:border-box;margin:0px;text-align:center;\u0022\u003E\u003Cbr\u003E\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "price": "\u0026euro;0.00",
-      "status": "active",
-      "creation_date": "26/11/2025, 12:52:04",
-      "last_update_on": "21/12/2026, 12:14:31",
-      "creator_id": "4538",
-      "hide_from_catalog": "1",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1771330381_opasna-roba.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1771330382_opasna-roba.png",
-      "certification": "BG Certificate for Initial and Requalification only",
-      "certification_duration": "Forever",
-      "custom_field_2": "Compliance",
-      "custom_field_4": "6",
-      "custom_field_5": "Goldair Handling",
-      "custom_field_6": "Training program complies with the requirements of IATA Dangerous Goods Training Guidance (function 7.4)",
-      "custom_field_7": "Refresher Training must be provided within 24 months",
-      "custom_field_9": "80 %",
-      "custom_field_10": "ILT",
-      "custom_field_11": "Requalification",
-      "custom_field_16": "BG/GHB-DGR4 (I)",
-      "custom_field_17": "BG/GHB-DGR4 (R)",
       "custom_field_18": ""
     },
     {
@@ -72612,7 +72565,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "09/04/2025, 15:21:35",
-      "last_update_on": "21/12/2026, 12:12:44",
+      "last_update_on": "22/12/2026, 13:42:54",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "30",
@@ -72635,7 +72588,7 @@
       "custom_field_11": "Recurrent/Refresher",
       "custom_field_16": "BG/GHB-DGR4 (I)",
       "custom_field_17": "",
-      "custom_field_18": "BG/GHB-DGR4 (Q)"
+      "custom_field_18": ""
     },
     {
       "id": "1733",
@@ -79072,7 +79025,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "21/02/2025, 10:45:28",
-      "last_update_on": "16/06/2026, 11:44:14",
+      "last_update_on": "22/12/2026, 15:36:33",
       "creator_id": "648",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -79106,7 +79059,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "21/02/2025, 10:51:46",
-      "last_update_on": "19/05/2026, 09:18:04",
+      "last_update_on": "22/12/2026, 15:35:35",
       "creator_id": "648",
       "hide_from_catalog": "1",
       "time_limit": "30",
@@ -85796,6 +85749,40 @@
       "custom_field_18": null
     },
     {
+      "id": "2010",
+      "name": "HO - Operation Specifications of Unitized Cargo",
+      "code": "AIR-HO/CGO",
+      "category_id": "28",
+      "description": "\u0397 \u03B5\u03BA\u03C0\u03B1\u03AF\u03B4\u03B5\u03C5\u03C3\u03B7 \u03C0\u03B1\u03C1\u03AD\u03C7\u03B5\u03C4\u03B1\u03B9 \u03B1\u03C0\u03CC \u03C4\u03B7\u03BD \u03B1\u03B5\u03C1\u03BF\u03C0\u03BF\u03C1\u03B9\u03BA\u03AE \u03B5\u03C4\u03B1\u03B9\u03C1\u03B5\u03AF\u03B1.\u003Cbr /\u003ETraining provided by the airline.",
+      "price": "\u0026euro;0.00",
+      "status": "active",
+      "creation_date": "22/12/2026, 10:00:27",
+      "last_update_on": "22/12/2026, 15:56:01",
+      "creator_id": "648",
+      "hide_from_catalog": "1",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1785920538_0ec05ca2fdce4291a9c0e74313db96be__1_.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1785920539_0ec05ca2fdce4291a9c0e74313db96be__1_.png",
+      "certification": "EXTERNAL CERTIFICATE",
+      "certification_duration": "Forever",
+      "custom_field_2": "Airline",
+      "custom_field_4": "2",
+      "custom_field_5": "HO AIRLINES",
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": "e-Learning",
+      "custom_field_11": "Main",
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
       "id": "1818",
       "name": "HO - Passenger Service Training",
       "code": "AIR-HO PAX",
@@ -89238,7 +89225,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "08/05/2024, 13:36:08",
-      "last_update_on": "20/04/2026, 09:56:12",
+      "last_update_on": "22/12/2026, 15:37:25",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -89272,7 +89259,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "12/07/2024, 12:40:37",
-      "last_update_on": "31/03/2026, 15:47:02",
+      "last_update_on": "22/12/2026, 15:34:16",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "30",
@@ -90352,16 +90339,16 @@
       "custom_field_18": null
     },
     {
-      "id": "1972",
+      "id": "1993",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "15/12/2026, 14:09:47",
-      "last_update_on": "15/12/2026, 14:09:47",
-      "creator_id": "460",
+      "creation_date": "17/12/2026, 16:54:37",
+      "last_update_on": "17/12/2026, 16:54:37",
+      "creator_id": "62",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -90386,16 +90373,50 @@
       "custom_field_18": null
     },
     {
-      "id": "1993",
+      "id": "1982",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "17/12/2026, 16:54:37",
-      "last_update_on": "17/12/2026, 16:54:37",
-      "creator_id": "62",
+      "creation_date": "16/12/2026, 13:23:07",
+      "last_update_on": "16/12/2026, 13:23:07",
+      "creator_id": "1",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
+      "id": "1972",
+      "name": "New course",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "15/12/2026, 14:09:47",
+      "last_update_on": "15/12/2026, 14:09:47",
+      "creator_id": "460",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -90488,16 +90509,16 @@
       "custom_field_18": null
     },
     {
-      "id": "1982",
+      "id": "1935",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "16/12/2026, 13:23:07",
-      "last_update_on": "16/12/2026, 13:23:07",
-      "creator_id": "1",
+      "creation_date": "03/12/2026, 10:19:59",
+      "last_update_on": "03/12/2026, 10:19:59",
+      "creator_id": "62",
       "hide_from_catalog": "0",
       "time_limit": "0",
       "start_datetime": null,
@@ -90522,15 +90543,15 @@
       "custom_field_18": null
     },
     {
-      "id": "1935",
+      "id": "2012",
       "name": "New course",
       "code": "",
       "category_id": null,
       "description": "",
       "price": "\u0026euro;0.00",
       "status": "inactive",
-      "creation_date": "03/12/2026, 10:19:59",
-      "last_update_on": "03/12/2026, 10:19:59",
+      "creation_date": "22/12/2026, 12:46:29",
+      "last_update_on": "22/12/2026, 12:46:29",
       "creator_id": "62",
       "hide_from_catalog": "0",
       "time_limit": "0",
@@ -96914,6 +96935,40 @@
       "custom_field_18": null
     },
     {
+      "id": "2013",
+      "name": "test KYLI",
+      "code": "",
+      "category_id": null,
+      "description": "",
+      "price": "\u0026euro;0.00",
+      "status": "inactive",
+      "creation_date": "22/12/2026, 14:20:49",
+      "last_update_on": "22/12/2026, 14:21:25",
+      "creator_id": "840",
+      "hide_from_catalog": "0",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/images/rb_unknown_small.png",
+      "certification": null,
+      "certification_duration": null,
+      "custom_field_2": null,
+      "custom_field_4": null,
+      "custom_field_5": null,
+      "custom_field_6": null,
+      "custom_field_7": null,
+      "custom_field_9": null,
+      "custom_field_10": null,
+      "custom_field_11": null,
+      "custom_field_16": null,
+      "custom_field_17": null,
+      "custom_field_18": null
+    },
+    {
       "id": "469",
       "name": "TK - Departure Control System",
       "code": "AIR-TK/CLC",
@@ -97662,40 +97717,6 @@
       "custom_field_18": null
     },
     {
-      "id": "1135",
-      "name": "UPS Security/DG Awareness",
-      "code": "AIR-UPS/RMPDG (EN)",
-      "category_id": "28",
-      "description": "\u003Cdiv style=\u0022text-align:center;\u0022\u003EWelcome to the course\u003C/div\u003E\u003Cdiv style=\u0022text-align:center;\u0022\u003E\u003Ch2 style=\u0022text-align:center;\u0022\u003EUPS Security/DG Awareness (EN)\u003C/h2\u003E\u003Cp\u003EFor any assistance or questions during the training, please contact us:\u003C/p\u003E\u003Cul\u003E\u003Cli style=\u0022text-align:left;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;\u0022\u003EPhone:\u003C/span\u003E\u0026nbsp; 30 210 35 37182 (availability Monday-Friday 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022text-align:left;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E \u003Ca\u003EDL-Training-Greece@goldair-handling.com\u003C/a\u003E\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E",
-      "price": "\u0026euro;0.00",
-      "status": "active",
-      "creation_date": "07/10/2025, 18:16:16",
-      "last_update_on": "21/12/2026, 11:46:11",
-      "creator_id": "3",
-      "hide_from_catalog": "1",
-      "time_limit": "0",
-      "start_datetime": null,
-      "expiration_datetime": null,
-      "level": null,
-      "shared": "0",
-      "shared_url": "",
-      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1717404719_0_BvnlSFZN_C5wCSuY.png",
-      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1717404720_0_BvnlSFZN_C5wCSuY.png",
-      "certification": "EXTERNAL CERTIFICATE",
-      "certification_duration": "17 months",
-      "custom_field_2": "Compliance",
-      "custom_field_4": "1",
-      "custom_field_5": "UPS/Goldair Handling",
-      "custom_field_6": "",
-      "custom_field_7": "",
-      "custom_field_9": "",
-      "custom_field_10": "e-Learning",
-      "custom_field_11": "Main",
-      "custom_field_16": "",
-      "custom_field_17": "",
-      "custom_field_18": ""
-    },
-    {
       "id": "1738",
       "name": "UPS Security/DG Awareness",
       "code": "AIR-UPS/CGODG (EN)",
@@ -97754,6 +97775,40 @@
       "custom_field_2": "Airline",
       "custom_field_4": "1",
       "custom_field_5": "UPS - Goldair Handling",
+      "custom_field_6": "",
+      "custom_field_7": "",
+      "custom_field_9": "",
+      "custom_field_10": "e-Learning",
+      "custom_field_11": "Main",
+      "custom_field_16": "",
+      "custom_field_17": "",
+      "custom_field_18": ""
+    },
+    {
+      "id": "1135",
+      "name": "UPS Security/DG Awareness",
+      "code": "AIR-UPS/RMPDG (EN)",
+      "category_id": "28",
+      "description": "\u003Cdiv style=\u0022text-align:center;\u0022\u003EWelcome to the course\u003C/div\u003E\u003Cdiv style=\u0022text-align:center;\u0022\u003E\u003Ch2 style=\u0022text-align:center;\u0022\u003EUPS Security/DG Awareness (EN)\u003C/h2\u003E\u003Cp\u003EFor any assistance or questions during the training, please contact us:\u003C/p\u003E\u003Cul\u003E\u003Cli style=\u0022text-align:left;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;\u0022\u003EPhone:\u003C/span\u003E\u0026nbsp; 30 210 35 37182 (availability Monday-Friday 09:00-17:00)\u003C/li\u003E\u003Cli style=\u0022text-align:left;\u0022\u003E\u003Cspan style=\u0022font-weight:bold;\u0022\u003EEmail:\u003C/span\u003E \u003Ca\u003EDL-Training-Greece@goldair-handling.com\u003C/a\u003E\u003C/li\u003E\u003C/ul\u003E\u003C/div\u003E",
+      "price": "\u0026euro;0.00",
+      "status": "active",
+      "creation_date": "07/10/2025, 18:16:16",
+      "last_update_on": "21/12/2026, 11:46:11",
+      "creator_id": "3",
+      "hide_from_catalog": "1",
+      "time_limit": "0",
+      "start_datetime": null,
+      "expiration_datetime": null,
+      "level": null,
+      "shared": "0",
+      "shared_url": "",
+      "avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1717404719_0_BvnlSFZN_C5wCSuY.png",
+      "big_avatar": "https://d3j0t7vrtr92dk.cloudfront.net/train4success/1717404720_0_BvnlSFZN_C5wCSuY.png",
+      "certification": "EXTERNAL CERTIFICATE",
+      "certification_duration": "17 months",
+      "custom_field_2": "Compliance",
+      "custom_field_4": "1",
+      "custom_field_5": "UPS/Goldair Handling",
       "custom_field_6": "",
       "custom_field_7": "",
       "custom_field_9": "",
@@ -97840,7 +97895,7 @@
       "price": "\u0026euro;0.00",
       "status": "active",
       "creation_date": "08/05/2024, 13:36:06",
-      "last_update_on": "21/12/2026, 11:45:20",
+      "last_update_on": "22/12/2026, 11:23:32",
       "creator_id": "1",
       "hide_from_catalog": "1",
       "time_limit": "0",
@@ -99234,21 +99289,9 @@
       "prerequisite_rule_set": "1"
     },
     {
-      "course_id": "1303",
-      "prerequisite_course_id": "904",
-      "prerequisite_course_name": "BG/DGR for Passenger Handling Personnel - Initial (BG/GHB-DGR5 (I))",
-      "prerequisite_rule_set": "1"
-    },
-    {
       "course_id": "905",
       "prerequisite_course_id": "904",
       "prerequisite_course_name": "BG/DGR for Passenger Handling Personnel - Initial (BG/GHB-DGR5 (I))",
-      "prerequisite_rule_set": "1"
-    },
-    {
-      "course_id": "1307",
-      "prerequisite_course_id": "902",
-      "prerequisite_course_name": "BG/DGR for Ramp and Warehouse Personnel - Initial (BG/GHB-DGR4 (I))",
       "prerequisite_rule_set": "1"
     },
     {
